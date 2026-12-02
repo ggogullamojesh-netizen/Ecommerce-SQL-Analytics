@@ -1,0 +1,101 @@
+product_id,product_name,category,list_price
+1,Wireless Mouse - Standard,Electronics,199
+2,Wireless Mouse - Premium,Electronics,1999
+3,Bluetooth Speaker - Standard,Electronics,1499
+4,Bluetooth Speaker - Premium,Electronics,499
+5,USB-C Charger - Standard,Electronics,299
+6,USB-C Charger - Premium,Electronics,4999
+7,Power Bank - Standard,Electronics,2499
+8,Power Bank - Premium,Electronics,699
+9,Keyboard - Standard,Electronics,399
+10,Keyboard - Premium,Electronics,899
+11,Webcam - Standard,Electronics,1199
+12,Webcam - Premium,Electronics,4999
+13,Headphones - Standard,Electronics,2499
+14,Headphones - Premium,Electronics,199
+15,Smart Watch - Standard,Electronics,299
+16,Smart Watch - Premium,Electronics,4999
+17,Laptop Stand - Standard,Electronics,299
+18,Laptop Stand - Premium,Electronics,2499
+19,Monitor - Standard,Electronics,1999
+20,Monitor - Premium,Electronics,1499
+21,Cotton T-Shirt - Standard,Fashion,399
+22,Cotton T-Shirt - Premium,Fashion,4999
+23,Denim Jeans - Standard,Fashion,3499
+24,Denim Jeans - Premium,Fashion,499
+25,Sneakers - Standard,Fashion,4999
+26,Sneakers - Premium,Fashion,4999
+27,Hoodie - Standard,Fashion,399
+28,Hoodie - Premium,Fashion,299
+29,Formal Shirt - Standard,Fashion,699
+30,Formal Shirt - Premium,Fashion,2499
+31,Backpack - Standard,Fashion,199
+32,Backpack - Premium,Fashion,199
+33,Sunglasses - Standard,Fashion,2499
+34,Sunglasses - Premium,Fashion,899
+35,Kurta - Standard,Fashion,4999
+36,Kurta - Premium,Fashion,699
+37,Sports Shoes - Standard,Fashion,299
+38,Sports Shoes - Premium,Fashion,3499
+39,Jacket - Standard,Fashion,3499
+40,Jacket - Premium,Fashion,1499
+41,Water Bottle - Standard,Home & Kitchen,399
+42,Water Bottle - Premium,Home & Kitchen,1999
+43,Frying Pan - Standard,Home & Kitchen,2499
+44,Frying Pan - Premium,Home & Kitchen,199
+45,Bedsheet - Standard,Home & Kitchen,4999
+46,Bedsheet - Premium,Home & Kitchen,1499
+47,Table Lamp - Standard,Home & Kitchen,899
+48,Table Lamp - Premium,Home & Kitchen,699
+49,Storage Box - Standard,Home & Kitchen,2499
+50,Storage Box - Premium,Home & Kitchen,1199
+51,Coffee Mug - Standard,Home & Kitchen,1999
+52,Coffee Mug - Premium,Home & Kitchen,3499
+53,Mixer Jar - Standard,Home & Kitchen,499
+54,Mixer Jar - Premium,Home & Kitchen,699
+55,Lunch Box - Standard,Home & Kitchen,499
+56,Lunch Box - Premium,Home & Kitchen,1199
+57,Towel Set - Standard,Home & Kitchen,1499
+58,Towel Set - Premium,Home & Kitchen,499
+59,Desk Organizer - Standard,Home & Kitchen,499
+60,Desk Organizer - Premium,Home & Kitchen,499
+61,Face Wash - Standard,Beauty,899
+62,Face Wash - Premium,Beauty,899
+63,Shampoo - Standard,Beauty,499
+64,Shampoo - Premium,Beauty,899
+65,Sunscreen - Standard,Beauty,199
+66,Sunscreen - Premium,Beauty,699
+67,Body Lotion - Standard,Beauty,2499
+68,Body Lotion - Premium,Beauty,699
+69,Lip Balm - Standard,Beauty,3499
+70,Lip Balm - Premium,Beauty,1499
+71,Hair Oil - Standard,Beauty,199
+72,Hair Oil - Premium,Beauty,899
+73,Face Serum - Standard,Beauty,3499
+74,Face Serum - Premium,Beauty,1499
+75,Hand Cream - Standard,Beauty,2499
+76,Hand Cream - Premium,Beauty,4999
+77,Conditioner - Standard,Beauty,1199
+78,Conditioner - Premium,Beauty,299
+79,Soap Pack - Standard,Beauty,1199
+80,Soap Pack - Premium,Beauty,199
+81,Yoga Mat - Standard,Sports,2499
+82,Yoga Mat - Premium,Sports,4999
+83,Skipping Rope - Standard,Sports,1999
+84,Skipping Rope - Premium,Sports,1999
+85,Resistance Band - Standard,Sports,2499
+86,Resistance Band - Premium,Sports,499
+87,Football - Standard,Sports,3499
+88,Football - Premium,Sports,1499
+89,Badminton Racket - Standard,Sports,299
+90,Badminton Racket - Premium,Sports,399
+91,Gym Gloves - Standard,Sports,1499
+92,Gym Gloves - Premium,Sports,899
+93,Dumbbell - Standard,Sports,2499
+94,Dumbbell - Premium,Sports,1999
+95,Sports Bottle - Standard,Sports,2499
+96,Sports Bottle - Premium,Sports,899
+97,Cricket Ball - Standard,Sports,299
+98,Cricket Ball - Premium,Sports,899
+99,Exercise Mat - Standard,Sports,299
+100,Exercise Mat - Premium,Sports,699

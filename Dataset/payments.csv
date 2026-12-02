@@ -1,0 +1,2001 @@
+payment_id,order_id,payment_method,payment_status,amount
+1,1,UPI,Paid,5097.20
+2,2,Card,Paid,6998.00
+3,3,Wallet,Paid,2920.35
+4,4,Card,Refunded,4398.00
+5,5,Wallet,Paid,2698.20
+6,6,Cash on Delivery,Paid,4252.15
+7,7,Card,Paid,1632.35
+8,8,Net Banking,Paid,998.00
+9,9,UPI,Paid,11797.10
+10,10,UPI,Paid,5437.60
+11,11,Card,Paid,4098.20
+12,12,Net Banking,Paid,6047.15
+13,13,UPI,Paid,4597.20
+14,14,Net Banking,Paid,5846.15
+15,15,Cash on Delivery,Paid,11746.55
+16,16,UPI,Paid,2499.00
+17,17,Net Banking,Paid,1898.20
+18,18,Cash on Delivery,Paid,1999.20
+19,19,Wallet,Refunded,3499.00
+20,20,Card,Paid,6005.20
+21,21,Card,Paid,2423.15
+22,22,Wallet,Refunded,1799.10
+23,23,Net Banking,Paid,9667.25
+24,24,Cash on Delivery,Paid,4749.05
+25,25,Net Banking,Paid,699.00
+26,26,Net Banking,Paid,1941.25
+27,27,Net Banking,Paid,199.00
+28,28,Card,Paid,11342.90
+29,29,UPI,Refunded,618.25
+30,30,Card,Paid,822.15
+31,31,Card,Paid,1637.20
+32,32,Wallet,Paid,5337.30
+33,33,UPI,Paid,1528.30
+34,34,Net Banking,Paid,598.00
+35,35,Cash on Delivery,Refunded,3506.10
+36,36,UPI,Paid,299.00
+37,37,UPI,Paid,664.05
+38,38,Card,Paid,2499.00
+39,39,Net Banking,Paid,1696.60
+40,40,Net Banking,Paid,8345.70
+41,41,Cash on Delivery,Paid,7697.00
+42,42,Cash on Delivery,Paid,499.00
+43,43,Wallet,Paid,6136.55
+44,44,Wallet,Paid,299.00
+45,45,UPI,Paid,658.10
+46,46,Card,Paid,6257.20
+47,47,UPI,Paid,2499.00
+48,48,Wallet,Paid,6648.10
+49,49,Cash on Delivery,Paid,3455.20
+50,50,Wallet,Paid,9837.25
+51,51,Net Banking,Paid,1199.20
+52,52,UPI,Paid,8895.10
+53,53,UPI,Paid,2012.15
+54,54,UPI,Refunded,638.40
+55,55,Cash on Delivery,Paid,8667.45
+56,56,Card,Paid,1019.15
+57,57,Card,Paid,424.15
+58,58,Wallet,Paid,1699.15
+59,59,Net Banking,Paid,5897.00
+60,60,Wallet,Paid,1156.10
+61,61,Card,Refunded,8797.10
+62,62,Wallet,Paid,5597.20
+63,63,Wallet,Paid,998.00
+64,64,Card,Refunded,1798.00
+65,65,UPI,Paid,718.20
+66,66,Card,Refunded,189.05
+67,67,UPI,Refunded,863.25
+68,68,UPI,Paid,1063.25
+69,69,UPI,Paid,2499.00
+70,70,Wallet,Paid,699.00
+71,71,Card,Paid,254.15
+72,72,UPI,Paid,1422.15
+73,73,Cash on Delivery,Paid,499.00
+74,74,Wallet,Paid,4197.20
+75,75,Wallet,Paid,1263.15
+76,76,Wallet,Refunded,2298.25
+77,77,Wallet,Paid,17145.75
+78,78,Net Banking,Paid,7371.35
+79,79,Cash on Delivery,Paid,1412.35
+80,80,Cash on Delivery,Paid,809.10
+81,81,Wallet,Refunded,498.00
+82,82,Cash on Delivery,Paid,3187.05
+83,83,Wallet,Paid,254.15
+84,84,Cash on Delivery,Paid,2398.00
+85,85,Cash on Delivery,Paid,10596.00
+86,86,Net Banking,Paid,499.00
+87,87,Cash on Delivery,Paid,2037.20
+88,88,Wallet,Refunded,12755.20
+89,89,Wallet,Paid,3998.00
+90,90,Net Banking,Refunded,6297.00
+91,91,Net Banking,Refunded,517.40
+92,92,Wallet,Paid,719.20
+93,93,Net Banking,Refunded,499.00
+94,94,Card,Paid,3247.10
+95,95,Cash on Delivery,Paid,2698.10
+96,96,Cash on Delivery,Paid,4749.05
+97,97,Wallet,Paid,2437.35
+98,98,Wallet,Refunded,10146.40
+99,99,Card,Paid,4749.05
+100,100,Card,Refunded,5260.85
+101,101,Net Banking,Paid,5012.35
+102,102,Wallet,Paid,5071.05
+103,103,UPI,Paid,6172.15
+104,104,Card,Paid,6575.20
+105,105,Cash on Delivery,Paid,4749.05
+106,106,Cash on Delivery,Paid,9966.35
+107,107,Net Banking,Paid,2947.30
+108,108,Wallet,Paid,15419.45
+109,109,Wallet,Paid,1798.00
+110,110,Card,Paid,12250.05
+111,111,Net Banking,Refunded,7855.60
+112,112,Card,Paid,1499.00
+113,113,Card,Paid,449.10
+114,114,Cash on Delivery,Paid,2124.15
+115,115,Net Banking,Paid,3351.15
+116,116,Net Banking,Paid,299.00
+117,117,Card,Paid,4748.10
+118,118,Card,Paid,676.60
+119,119,Wallet,Paid,6648.10
+120,120,Card,Paid,5048.05
+121,121,Card,Paid,1424.05
+122,122,Card,Paid,5272.05
+123,123,Wallet,Paid,199.00
+124,124,Wallet,Paid,4606.50
+125,125,UPI,Refunded,2550.05
+126,126,Net Banking,Paid,1877.50
+127,127,UPI,Refunded,2974.15
+128,128,Card,Refunded,1596.50
+129,129,Wallet,Paid,1999.00
+130,130,Cash on Delivery,Paid,399.00
+131,131,UPI,Paid,2974.15
+132,132,Wallet,Paid,9194.80
+133,133,Cash on Delivery,Refunded,6166.70
+134,134,UPI,Paid,9498.10
+135,135,Cash on Delivery,Paid,1078.05
+136,136,Card,Refunded,1617.40
+137,137,UPI,Paid,757.20
+138,138,Wallet,Paid,8989.60
+139,139,Card,Paid,1093.25
+140,140,Cash on Delivery,Paid,2878.05
+141,141,Net Banking,Paid,20620.15
+142,142,Cash on Delivery,Paid,18495.00
+143,143,Wallet,Paid,4496.20
+144,144,Net Banking,Paid,1097.20
+145,145,Wallet,Paid,4450.05
+146,146,UPI,Paid,15744.65
+147,147,Card,Paid,4716.20
+148,148,Card,Paid,2124.15
+149,149,UPI,Paid,2998.00
+150,150,Cash on Delivery,Refunded,2463.30
+151,151,Card,Paid,4498.00
+152,152,Cash on Delivery,Paid,299.00
+153,153,Cash on Delivery,Paid,2499.00
+154,154,Wallet,Paid,2097.00
+155,155,Wallet,Paid,5897.00
+156,156,Card,Paid,1197.00
+157,157,Net Banking,Paid,1274.15
+158,158,Wallet,Paid,2316.00
+159,159,Card,Paid,7235.20
+160,160,Cash on Delivery,Paid,5598.40
+161,161,UPI,Refunded,299.00
+162,162,UPI,Paid,3499.00
+163,163,UPI,Paid,9601.50
+164,164,UPI,Paid,2427.30
+165,165,UPI,Refunded,169.15
+166,166,Wallet,Paid,4021.35
+167,167,Net Banking,Paid,3016.20
+168,168,Wallet,Paid,5748.10
+169,169,Wallet,Paid,3312.25
+170,170,Cash on Delivery,Paid,2292.45
+171,171,Cash on Delivery,Paid,14996.00
+172,172,Wallet,Paid,959.20
+173,173,UPI,Paid,3257.10
+174,174,Card,Paid,6657.20
+175,175,Net Banking,Paid,3047.50
+176,176,Card,Paid,2898.00
+177,177,Wallet,Paid,7846.30
+178,178,Card,Paid,798.40
+179,179,Cash on Delivery,Paid,10621.60
+180,180,UPI,Paid,1199.00
+181,181,Net Banking,Paid,2887.25
+182,182,Net Banking,Paid,14746.55
+183,183,UPI,Paid,6711.60
+184,184,Net Banking,Paid,2808.30
+185,185,Net Banking,Paid,2096.00
+186,186,Card,Paid,3243.25
+187,187,Card,Paid,6295.20
+188,188,Card,Paid,499.00
+189,189,UPI,Paid,2499.00
+190,190,Cash on Delivery,Paid,3748.10
+191,191,Net Banking,Paid,7196.00
+192,192,Net Banking,Paid,6877.25
+193,193,Card,Paid,6165.30
+194,194,Wallet,Paid,598.00
+195,195,Card,Paid,764.15
+196,196,Card,Refunded,1424.05
+197,197,Wallet,Paid,4157.20
+198,198,Wallet,Refunded,2499.00
+199,199,Card,Paid,2698.00
+200,200,Net Banking,Paid,499.00
+201,201,Net Banking,Paid,8255.45
+202,202,Cash on Delivery,Paid,2796.00
+203,203,UPI,Paid,3873.05
+204,204,Net Banking,Paid,9694.20
+205,205,Net Banking,Refunded,559.20
+206,206,UPI,Paid,9947.15
+207,207,Cash on Delivery,Paid,1199.00
+208,208,Cash on Delivery,Paid,4998.00
+209,209,Cash on Delivery,Paid,6436.40
+210,210,Card,Paid,1698.00
+211,211,Net Banking,Paid,3398.30
+212,212,Cash on Delivery,Paid,959.20
+213,213,UPI,Paid,2499.00
+214,214,Net Banking,Paid,1367.10
+215,215,Card,Paid,2053.25
+216,216,Cash on Delivery,Paid,3072.15
+217,217,Cash on Delivery,Paid,1395.00
+218,218,Cash on Delivery,Paid,10497.20
+219,219,Net Banking,Paid,6623.25
+220,220,UPI,Paid,7723.20
+221,221,Wallet,Paid,1274.15
+222,222,Net Banking,Paid,1007.20
+223,223,UPI,Paid,3797.00
+224,224,Net Banking,Refunded,1999.00
+225,225,Net Banking,Paid,2499.00
+226,226,UPI,Paid,398.00
+227,227,UPI,Paid,2392.15
+228,228,Card,Paid,399.20
+229,229,Cash on Delivery,Paid,3348.10
+230,230,UPI,Paid,3832.25
+231,231,Cash on Delivery,Paid,5436.40
+232,232,UPI,Refunded,899.00
+233,233,UPI,Paid,8406.25
+234,234,Net Banking,Paid,7696.00
+235,235,Net Banking,Refunded,4267.15
+236,236,Wallet,Paid,1398.00
+237,237,UPI,Paid,1528.30
+238,238,UPI,Paid,399.00
+239,239,Cash on Delivery,Paid,7147.50
+240,240,Card,Paid,4397.20
+241,241,Cash on Delivery,Refunded,8779.60
+242,242,Card,Paid,20495.00
+243,243,Cash on Delivery,Paid,33592.20
+244,244,Cash on Delivery,Paid,6297.10
+245,245,Card,Paid,4795.00
+246,246,Cash on Delivery,Refunded,1443.30
+247,247,Card,Paid,598.00
+248,248,Wallet,Paid,10305.80
+249,249,UPI,Paid,2398.40
+250,250,Net Banking,Paid,2374.05
+251,251,UPI,Paid,9284.50
+252,252,Net Banking,Paid,2589.15
+253,253,Cash on Delivery,Paid,4466.70
+254,254,UPI,Paid,4353.05
+255,255,UPI,Paid,5221.05
+256,256,Card,Paid,1274.15
+257,257,Net Banking,Paid,1999.00
+258,258,Card,Paid,1976.30
+259,259,Cash on Delivery,Paid,2499.00
+260,260,UPI,Paid,2374.05
+261,261,Net Banking,Paid,4796.05
+262,262,Wallet,Paid,897.00
+263,263,Net Banking,Paid,1018.20
+264,264,UPI,Refunded,5061.20
+265,265,UPI,Paid,4947.30
+266,266,UPI,Paid,2698.00
+267,267,Cash on Delivery,Paid,269.10
+268,268,UPI,Paid,499.00
+269,269,Card,Paid,6595.00
+270,270,Cash on Delivery,Refunded,8497.00
+271,271,Card,Paid,11960.15
+272,272,Wallet,Paid,1196.00
+273,273,Cash on Delivery,Paid,1858.10
+274,274,Net Banking,Paid,7775.40
+275,275,Net Banking,Paid,6018.15
+276,276,Cash on Delivery,Paid,2827.10
+277,277,Wallet,Paid,9243.30
+278,278,Wallet,Paid,239.20
+279,279,Card,Paid,8995.60
+280,280,Cash on Delivery,Paid,5898.00
+281,281,UPI,Refunded,2622.05
+282,282,Net Banking,Paid,5598.40
+283,283,Wallet,Paid,2396.40
+284,284,Net Banking,Paid,3306.30
+285,285,Cash on Delivery,Paid,4672.45
+286,286,UPI,Refunded,7860.45
+287,287,Wallet,Paid,499.00
+288,288,UPI,Paid,1899.05
+289,289,Wallet,Paid,2499.00
+290,290,Card,Paid,3996.00
+291,291,Net Banking,Paid,2822.15
+292,292,Net Banking,Paid,767.15
+293,293,UPI,Paid,1957.30
+294,294,Card,Paid,10397.10
+295,295,Net Banking,Refunded,1298.20
+296,296,Wallet,Paid,1837.30
+297,297,Card,Paid,4648.10
+298,298,Cash on Delivery,Paid,7998.40
+299,299,Wallet,Paid,559.20
+300,300,Net Banking,Refunded,7196.00
+301,301,UPI,Refunded,2476.40
+302,302,Card,Paid,1499.00
+303,303,UPI,Paid,424.15
+304,304,Wallet,Refunded,3998.00
+305,305,UPI,Refunded,764.15
+306,306,Card,Refunded,499.00
+307,307,UPI,Paid,1323.15
+308,308,UPI,Paid,5255.40
+309,309,Cash on Delivery,Refunded,3999.20
+310,310,UPI,Paid,962.35
+311,311,Wallet,Refunded,284.05
+312,312,UPI,Paid,11196.40
+313,313,Cash on Delivery,Paid,8197.25
+314,314,Cash on Delivery,Refunded,7241.45
+315,315,UPI,Paid,2981.25
+316,316,Card,Paid,8295.30
+317,317,UPI,Paid,948.10
+318,318,Net Banking,Paid,5323.05
+319,319,Wallet,Paid,358.20
+320,320,Cash on Delivery,Paid,3998.00
+321,321,Wallet,Refunded,6481.45
+322,322,Net Banking,Paid,6055.40
+323,323,UPI,Paid,837.20
+324,324,Wallet,Refunded,9995.75
+325,325,Wallet,Paid,5406.30
+326,326,Cash on Delivery,Paid,284.05
+327,327,Net Banking,Paid,6626.10
+328,328,Wallet,Paid,559.20
+329,329,Wallet,Paid,10592.15
+330,330,UPI,Paid,4064.90
+331,331,UPI,Refunded,4022.15
+332,332,Net Banking,Refunded,7776.50
+333,333,Cash on Delivery,Refunded,998.00
+334,334,Cash on Delivery,Paid,2867.50
+335,335,Net Banking,Paid,4297.40
+336,336,Wallet,Paid,3499.00
+337,337,Cash on Delivery,Paid,2847.15
+338,338,Card,Refunded,254.15
+339,339,UPI,Paid,7896.00
+340,340,Wallet,Paid,6196.40
+341,341,Wallet,Paid,2249.10
+342,342,UPI,Refunded,12797.20
+343,343,Cash on Delivery,Refunded,3698.15
+344,344,Cash on Delivery,Paid,4499.10
+345,345,Card,Paid,17805.10
+346,346,UPI,Paid,4997.30
+347,347,Wallet,Paid,7216.20
+348,348,Card,Paid,559.20
+349,349,Net Banking,Paid,199.00
+350,350,UPI,Paid,3315.40
+351,351,Wallet,Paid,284.05
+352,352,UPI,Refunded,9372.30
+353,353,UPI,Paid,809.10
+354,354,Net Banking,Refunded,6298.20
+355,355,UPI,Paid,4621.35
+356,356,Card,Paid,2637.15
+357,357,UPI,Paid,1499.00
+358,358,Wallet,Paid,4748.10
+359,359,Cash on Delivery,Paid,10162.15
+360,360,Cash on Delivery,Paid,7232.15
+361,361,Wallet,Paid,6097.20
+362,362,Cash on Delivery,Paid,4749.05
+363,363,UPI,Paid,1499.00
+364,364,Wallet,Paid,1398.00
+365,365,Card,Paid,4998.00
+366,366,Cash on Delivery,Paid,20493.20
+367,367,Wallet,Paid,5711.25
+368,368,Cash on Delivery,Paid,2499.00
+369,369,Wallet,Paid,9265.80
+370,370,Net Banking,Paid,4397.00
+371,371,Wallet,Paid,1407.30
+372,372,UPI,Paid,1528.30
+373,373,Card,Paid,12986.65
+374,374,Wallet,Paid,4097.10
+375,375,Wallet,Paid,4502.45
+376,376,Card,Paid,3417.15
+377,377,Card,Paid,1847.10
+378,378,UPI,Paid,5498.20
+379,379,Net Banking,Paid,957.60
+380,380,Net Banking,Paid,6397.00
+381,381,Net Banking,Paid,1777.05
+382,382,UPI,Paid,5977.35
+383,383,Net Banking,Paid,399.20
+384,384,Card,Refunded,1627.35
+385,385,Card,Refunded,1798.00
+386,386,UPI,Paid,2870.65
+387,387,UPI,Paid,1199.00
+388,388,Cash on Delivery,Paid,2882.25
+389,389,Wallet,Paid,798.40
+390,390,Net Banking,Paid,4248.30
+391,391,Net Banking,Paid,4678.20
+392,392,Net Banking,Paid,4526.10
+393,393,Card,Refunded,9230.85
+394,394,Net Banking,Paid,2977.40
+395,395,Net Banking,Paid,1398.00
+396,396,Net Banking,Paid,2307.40
+397,397,Cash on Delivery,Paid,1898.15
+398,398,Wallet,Paid,239.20
+399,399,Wallet,Paid,7447.30
+400,400,Card,Paid,7672.05
+401,401,Card,Paid,1057.20
+402,402,Card,Paid,2156.20
+403,403,Wallet,Paid,398.00
+404,404,Wallet,Refunded,398.00
+405,405,Cash on Delivery,Paid,3149.10
+406,406,Card,Refunded,7261.30
+407,407,Wallet,Refunded,10293.45
+408,408,UPI,Refunded,5360.55
+409,409,Card,Paid,4999.00
+410,410,Wallet,Paid,2712.25
+411,411,Card,Paid,2998.00
+412,412,UPI,Paid,1698.30
+413,413,Wallet,Paid,4999.00
+414,414,Net Banking,Paid,1349.10
+415,415,Card,Paid,1437.40
+416,416,Net Banking,Refunded,3603.25
+417,417,Cash on Delivery,Paid,3397.00
+418,418,Card,Paid,508.30
+419,419,Cash on Delivery,Paid,2427.30
+420,420,Card,Paid,4156.80
+421,421,Cash on Delivery,Paid,6998.00
+422,422,Net Banking,Refunded,3324.05
+423,423,Wallet,Paid,5889.55
+424,424,UPI,Paid,1274.15
+425,425,Net Banking,Refunded,2636.20
+426,426,Net Banking,Paid,6372.05
+427,427,UPI,Paid,3147.30
+428,428,UPI,Paid,3247.10
+429,429,Card,Paid,1377.20
+430,430,Card,Paid,5948.30
+431,431,Card,Paid,1798.00
+432,432,Card,Paid,3473.15
+433,433,Net Banking,Paid,9998.00
+434,434,Card,Paid,899.00
+435,435,Card,Paid,6195.75
+436,436,Wallet,Paid,499.00
+437,437,Net Banking,Paid,9722.20
+438,438,Card,Paid,4997.20
+439,439,Card,Paid,993.35
+440,440,Cash on Delivery,Paid,3417.20
+441,441,Wallet,Paid,7272.40
+442,442,Net Banking,Refunded,996.00
+443,443,Card,Paid,3977.10
+444,444,Card,Refunded,318.40
+445,445,Card,Paid,9396.05
+446,446,Card,Paid,398.00
+447,447,Card,Paid,2512.10
+448,448,Wallet,Paid,5997.00
+449,449,Cash on Delivery,Paid,2571.15
+450,450,UPI,Paid,10896.40
+451,451,Net Banking,Paid,6444.30
+452,452,Card,Refunded,3499.00
+453,453,Wallet,Paid,5067.30
+454,454,UPI,Paid,2896.20
+455,455,Wallet,Paid,4817.50
+456,456,Card,Paid,339.15
+457,457,Cash on Delivery,Paid,159.20
+458,458,UPI,Paid,6766.35
+459,459,UPI,Paid,4275.10
+460,460,Net Banking,Paid,3498.20
+461,461,Wallet,Paid,2374.05
+462,462,Net Banking,Paid,7997.00
+463,463,Card,Refunded,9147.55
+464,464,Net Banking,Paid,1199.00
+465,465,UPI,Paid,399.20
+466,466,Net Banking,Paid,559.20
+467,467,Cash on Delivery,Paid,4547.30
+468,468,UPI,Paid,6290.85
+469,469,Cash on Delivery,Refunded,1999.00
+470,470,Cash on Delivery,Paid,3822.45
+471,471,Card,Paid,9906.45
+472,472,Wallet,Paid,20172.30
+473,473,Card,Paid,3149.10
+474,474,Wallet,Paid,3271.45
+475,475,Cash on Delivery,Paid,4072.05
+476,476,Cash on Delivery,Paid,4747.30
+477,477,Net Banking,Paid,6998.00
+478,478,Wallet,Paid,1076.40
+479,479,UPI,Paid,1199.00
+480,480,Cash on Delivery,Paid,9998.00
+481,481,Wallet,Paid,3324.05
+482,482,UPI,Paid,2616.60
+483,483,Card,Paid,878.10
+484,484,Wallet,Paid,2314.55
+485,485,Net Banking,Refunded,299.00
+486,486,Net Banking,Paid,3621.05
+487,487,Card,Paid,2499.00
+488,488,UPI,Paid,4272.05
+489,489,Cash on Delivery,Paid,8247.15
+490,490,Net Banking,Paid,2627.20
+491,491,UPI,Paid,4897.30
+492,492,UPI,Paid,4499.10
+493,493,Cash on Delivery,Paid,9998.00
+494,494,Net Banking,Paid,3196.40
+495,495,Wallet,Paid,1599.20
+496,496,Card,Paid,1235.20
+497,497,UPI,Paid,4996.60
+498,498,Cash on Delivery,Refunded,5122.15
+499,499,Wallet,Paid,1577.20
+500,500,Cash on Delivery,Paid,199.00
+501,501,Net Banking,Refunded,4423.35
+502,502,Card,Paid,3926.70
+503,503,Cash on Delivery,Paid,897.00
+504,504,UPI,Paid,4749.05
+505,505,Cash on Delivery,Refunded,6147.30
+506,506,Net Banking,Refunded,2878.05
+507,507,Card,Paid,3627.10
+508,508,UPI,Paid,5937.30
+509,509,Wallet,Paid,169.15
+510,510,UPI,Paid,7071.45
+511,511,UPI,Paid,2256.20
+512,512,UPI,Paid,5685.30
+513,513,Wallet,Paid,7396.00
+514,514,Net Banking,Paid,3499.00
+515,515,Wallet,Paid,9445.20
+516,516,Cash on Delivery,Paid,3217.40
+517,517,Card,Paid,809.10
+518,518,Card,Paid,699.00
+519,519,Wallet,Refunded,189.05
+520,520,Card,Paid,5498.20
+521,521,Cash on Delivery,Paid,3027.10
+522,522,Card,Paid,2111.35
+523,523,Card,Paid,5195.20
+524,524,Card,Paid,299.00
+525,525,Wallet,Paid,239.20
+526,526,UPI,Refunded,764.15
+527,527,Cash on Delivery,Paid,14997.00
+528,528,UPI,Refunded,10161.45
+529,529,Net Banking,Paid,1499.00
+530,530,Cash on Delivery,Paid,5105.10
+531,531,Net Banking,Paid,2137.30
+532,532,Card,Paid,1156.20
+533,533,UPI,Paid,7121.15
+534,534,Net Banking,Paid,764.15
+535,535,Wallet,Paid,8498.00
+536,536,Net Banking,Paid,6396.40
+537,537,Wallet,Paid,2249.10
+538,538,Wallet,Paid,3018.35
+539,539,Wallet,Refunded,2052.15
+540,540,UPI,Paid,3062.05
+541,541,Cash on Delivery,Paid,1597.35
+542,542,Cash on Delivery,Paid,5991.60
+543,543,Net Banking,Paid,399.00
+544,544,Net Banking,Paid,3295.00
+545,545,UPI,Paid,2777.05
+546,546,UPI,Paid,4448.15
+547,547,Cash on Delivery,Paid,13055.30
+548,548,Card,Paid,3178.25
+549,549,Card,Refunded,1274.15
+550,550,UPI,Refunded,1602.25
+551,551,Wallet,Refunded,4318.40
+552,552,Cash on Delivery,Refunded,8720.20
+553,553,Wallet,Paid,3138.05
+554,554,Cash on Delivery,Paid,6998.00
+555,555,Card,Paid,5422.05
+556,556,Card,Paid,3297.20
+557,557,Cash on Delivery,Paid,4010.45
+558,558,Card,Paid,12396.00
+559,559,Wallet,Refunded,9897.30
+560,560,Net Banking,Paid,1068.15
+561,561,Cash on Delivery,Paid,2652.35
+562,562,Card,Paid,3562.55
+563,563,Card,Paid,7547.50
+564,564,UPI,Paid,1799.10
+565,565,UPI,Refunded,1999.00
+566,566,Wallet,Paid,474.05
+567,567,Card,Paid,399.20
+568,568,Cash on Delivery,Paid,4999.00
+569,569,Wallet,Paid,5998.00
+570,570,UPI,Paid,189.05
+571,571,Card,Paid,2603.30
+572,572,Net Banking,Paid,699.00
+573,573,UPI,Paid,9498.10
+574,574,Card,Paid,3135.15
+575,575,Card,Paid,1199.00
+576,576,Wallet,Paid,284.05
+577,577,UPI,Paid,918.20
+578,578,Wallet,Paid,5662.05
+579,579,UPI,Paid,8771.15
+580,580,Net Banking,Paid,1136.20
+581,581,Net Banking,Paid,254.15
+582,582,Cash on Delivery,Paid,7997.20
+583,583,Cash on Delivery,Paid,2898.20
+584,584,Wallet,Paid,4749.05
+585,585,UPI,Paid,9746.55
+586,586,Cash on Delivery,Refunded,1553.05
+587,587,Cash on Delivery,Paid,6871.15
+588,588,Cash on Delivery,Refunded,359.10
+589,589,Cash on Delivery,Paid,11796.40
+590,590,Wallet,Paid,1973.05
+591,591,UPI,Refunded,2097.00
+592,592,UPI,Paid,2328.25
+593,593,Cash on Delivery,Refunded,14289.45
+594,594,UPI,Paid,2998.00
+595,595,Card,Paid,2374.05
+596,596,Net Banking,Paid,4217.20
+597,597,Cash on Delivery,Paid,6423.05
+598,598,Net Banking,Paid,13375.65
+599,599,UPI,Paid,2096.00
+600,600,Net Banking,Paid,1737.20
+601,601,Cash on Delivery,Paid,2431.35
+602,602,Cash on Delivery,Paid,7222.45
+603,603,UPI,Paid,4749.05
+604,604,Net Banking,Paid,1138.10
+605,605,Wallet,Paid,2499.00
+606,606,Net Banking,Paid,1563.05
+607,607,Wallet,Paid,449.10
+608,608,Wallet,Paid,2897.00
+609,609,Card,Paid,7998.10
+610,610,Cash on Delivery,Paid,399.00
+611,611,Net Banking,Paid,1398.00
+612,612,Net Banking,Paid,1927.50
+613,613,Wallet,Paid,3173.15
+614,614,Wallet,Paid,499.00
+615,615,Cash on Delivery,Paid,11045.40
+616,616,Card,Paid,2716.40
+617,617,Wallet,Paid,3387.45
+618,618,Wallet,Paid,1780.55
+619,619,Cash on Delivery,Paid,1297.00
+620,620,UPI,Paid,1976.10
+621,621,Net Banking,Paid,4092.15
+622,622,UPI,Paid,159.20
+623,623,Card,Paid,699.00
+624,624,Wallet,Paid,4897.00
+625,625,UPI,Paid,7397.00
+626,626,Net Banking,Paid,8345.50
+627,627,Wallet,Paid,14247.15
+628,628,Net Banking,Paid,1208.30
+629,629,Cash on Delivery,Paid,1396.00
+630,630,UPI,Paid,3315.25
+631,631,UPI,Paid,3696.10
+632,632,Wallet,Paid,1553.05
+633,633,Net Banking,Paid,378.10
+634,634,UPI,Paid,8262.15
+635,635,Net Banking,Paid,1798.00
+636,636,Cash on Delivery,Paid,1898.20
+637,637,Cash on Delivery,Paid,6996.40
+638,638,Wallet,Paid,5263.25
+639,639,Net Banking,Paid,1274.15
+640,640,Cash on Delivery,Paid,6744.45
+641,641,UPI,Paid,568.10
+642,642,UPI,Paid,9622.15
+643,643,Net Banking,Paid,6527.30
+644,644,Net Banking,Refunded,5105.70
+645,645,Wallet,Paid,4286.55
+646,646,Cash on Delivery,Paid,1598.00
+647,647,Net Banking,Paid,399.00
+648,648,UPI,Paid,3297.10
+649,649,Card,Paid,7197.15
+650,650,Net Banking,Paid,11681.20
+651,651,Wallet,Paid,1857.40
+652,652,Card,Paid,1999.00
+653,653,Card,Paid,899.00
+654,654,UPI,Paid,5268.10
+655,655,UPI,Paid,3999.20
+656,656,Net Banking,Paid,9197.00
+657,657,UPI,Paid,318.40
+658,658,Wallet,Paid,5127.30
+659,659,UPI,Paid,3324.05
+660,660,Card,Paid,3822.45
+661,661,Cash on Delivery,Paid,199.00
+662,662,Cash on Delivery,Paid,7657.20
+663,663,Cash on Delivery,Paid,4998.00
+664,664,Cash on Delivery,Paid,2796.40
+665,665,Cash on Delivery,Paid,6997.00
+666,666,Card,Paid,10656.20
+667,667,Net Banking,Paid,7947.30
+668,668,Card,Paid,2741.45
+669,669,Wallet,Paid,8995.60
+670,670,Net Banking,Paid,4999.00
+671,671,UPI,Paid,269.10
+672,672,Card,Paid,559.20
+673,673,Cash on Delivery,Paid,399.00
+674,674,Net Banking,Paid,508.30
+675,675,Cash on Delivery,Paid,3698.00
+676,676,Net Banking,Paid,2298.20
+677,677,Wallet,Paid,1418.25
+678,678,Card,Paid,3998.40
+679,679,Card,Refunded,5182.35
+680,680,UPI,Paid,7497.00
+681,681,Cash on Delivery,Paid,7998.40
+682,682,Card,Paid,498.00
+683,683,Cash on Delivery,Paid,719.20
+684,684,Net Banking,Paid,7630.75
+685,685,UPI,Paid,2126.10
+686,686,Cash on Delivery,Paid,2423.15
+687,687,UPI,Paid,878.40
+688,688,Net Banking,Paid,12738.65
+689,689,Card,Refunded,8755.60
+690,690,UPI,Paid,10015.50
+691,691,Cash on Delivery,Paid,15496.00
+692,692,Net Banking,Paid,3535.30
+693,693,Net Banking,Paid,379.05
+694,694,Cash on Delivery,Paid,3998.40
+695,695,Wallet,Refunded,1019.15
+696,696,Net Banking,Paid,4991.30
+697,697,Wallet,Paid,3697.00
+698,698,Net Banking,Refunded,3998.00
+699,699,Net Banking,Paid,338.30
+700,700,Card,Paid,2037.15
+701,701,Card,Paid,11094.40
+702,702,Net Banking,Paid,12245.10
+703,703,Card,Refunded,1918.40
+704,704,Cash on Delivery,Paid,2374.05
+705,705,Cash on Delivery,Refunded,2808.30
+706,706,Cash on Delivery,Paid,1857.20
+707,707,UPI,Paid,3999.20
+708,708,Card,Paid,3999.20
+709,709,Cash on Delivery,Paid,2499.00
+710,710,Net Banking,Paid,5471.35
+711,711,Net Banking,Paid,4915.80
+712,712,Cash on Delivery,Paid,719.20
+713,713,Wallet,Paid,667.10
+714,714,UPI,Paid,1599.20
+715,715,Net Banking,Paid,559.20
+716,716,UPI,Refunded,917.20
+717,717,Cash on Delivery,Paid,899.00
+718,718,UPI,Paid,4396.30
+719,719,Net Banking,Paid,5646.10
+720,720,Card,Refunded,12894.70
+721,721,Net Banking,Paid,11397.45
+722,722,Cash on Delivery,Refunded,9998.00
+723,723,Card,Paid,9464.50
+724,724,Card,Paid,2197.20
+725,725,Wallet,Paid,179.10
+726,726,Cash on Delivery,Paid,2857.40
+727,727,Wallet,Paid,1707.15
+728,728,Wallet,Refunded,3898.20
+729,729,Card,Refunded,1999.20
+730,730,Wallet,Paid,7396.00
+731,731,Net Banking,Paid,3999.20
+732,732,Net Banking,Paid,8506.30
+733,733,Cash on Delivery,Paid,2124.15
+734,734,Card,Refunded,1297.00
+735,735,Wallet,Paid,1188.30
+736,736,Cash on Delivery,Refunded,6973.35
+737,737,Net Banking,Paid,9998.00
+738,738,UPI,Paid,9670.25
+739,739,Cash on Delivery,Paid,4947.50
+740,740,Card,Refunded,4998.00
+741,741,UPI,Paid,23245.35
+742,742,UPI,Paid,1349.10
+743,743,Wallet,Paid,699.00
+744,744,Net Banking,Paid,13996.20
+745,745,Card,Paid,2447.10
+746,746,Net Banking,Paid,4926.30
+747,747,Cash on Delivery,Paid,5698.00
+748,748,Wallet,Paid,7095.40
+749,749,Net Banking,Paid,4999.00
+750,750,Wallet,Paid,8247.15
+751,751,Card,Refunded,239.20
+752,752,Card,Paid,3085.50
+753,753,Wallet,Paid,1999.00
+754,754,UPI,Paid,299.00
+755,755,Net Banking,Refunded,3998.40
+756,756,Wallet,Paid,7196.40
+757,757,UPI,Paid,474.05
+758,758,Cash on Delivery,Paid,1118.40
+759,759,Wallet,Paid,1999.00
+760,760,UPI,Paid,5036.30
+761,761,Cash on Delivery,Paid,2106.10
+762,762,Cash on Delivery,Refunded,5197.10
+763,763,Wallet,Paid,6347.15
+764,764,UPI,Paid,8997.00
+765,765,Cash on Delivery,Paid,1136.20
+766,766,Card,Paid,5648.10
+767,767,Card,Refunded,2698.10
+768,768,Card,Refunded,6598.20
+769,769,UPI,Refunded,2797.40
+770,770,Cash on Delivery,Paid,5898.00
+771,771,UPI,Paid,1597.00
+772,772,Net Banking,Paid,11747.05
+773,773,UPI,Paid,10345.20
+774,774,Card,Refunded,3598.40
+775,775,Cash on Delivery,Paid,6536.50
+776,776,Net Banking,Paid,12571.25
+777,777,Cash on Delivery,Paid,3136.40
+778,778,UPI,Refunded,5648.10
+779,779,Card,Refunded,11834.70
+780,780,Cash on Delivery,Paid,854.05
+781,781,Net Banking,Paid,4556.20
+782,782,UPI,Paid,2823.15
+783,783,Card,Paid,3395.00
+784,784,Net Banking,Paid,6227.25
+785,785,Cash on Delivery,Refunded,499.00
+786,786,Card,Paid,4177.10
+787,787,UPI,Refunded,3671.35
+788,788,Card,Refunded,3462.10
+789,789,UPI,Paid,568.10
+790,790,Cash on Delivery,Paid,3499.00
+791,791,Card,Paid,169.15
+792,792,Net Banking,Paid,2499.00
+793,793,Card,Paid,1937.15
+794,794,Card,Paid,9842.30
+795,795,Card,Paid,1424.05
+796,796,Net Banking,Paid,998.00
+797,797,Card,Paid,5997.00
+798,798,Cash on Delivery,Paid,2696.20
+799,799,Cash on Delivery,Paid,6785.55
+800,800,UPI,Paid,9494.20
+801,801,Net Banking,Paid,299.00
+802,802,Net Banking,Paid,4571.15
+803,803,Card,Paid,4416.40
+804,804,UPI,Paid,498.00
+805,805,Cash on Delivery,Refunded,6796.00
+806,806,Net Banking,Refunded,7515.50
+807,807,Cash on Delivery,Paid,2499.00
+808,808,Net Banking,Paid,758.20
+809,809,UPI,Paid,358.20
+810,810,Card,Paid,2499.00
+811,811,UPI,Paid,2858.10
+812,812,Cash on Delivery,Paid,5198.00
+813,813,Cash on Delivery,Refunded,2317.60
+814,814,Card,Paid,5396.40
+815,815,Cash on Delivery,Paid,2083.25
+816,816,Net Banking,Paid,899.00
+817,817,Net Banking,Refunded,299.00
+818,818,UPI,Paid,2499.00
+819,819,Net Banking,Paid,499.00
+820,820,Card,Paid,6648.10
+821,821,Card,Refunded,7122.15
+822,822,UPI,Paid,2499.00
+823,823,Cash on Delivery,Paid,2077.60
+824,824,UPI,Paid,699.00
+825,825,Wallet,Paid,11520.15
+826,826,Cash on Delivery,Paid,4075.80
+827,827,Card,Paid,5648.10
+828,828,Net Banking,Paid,3350.15
+829,829,Card,Paid,1856.20
+830,830,UPI,Paid,1492.15
+831,831,Cash on Delivery,Paid,1366.60
+832,832,Wallet,Paid,1599.20
+833,833,UPI,Paid,2998.00
+834,834,Cash on Delivery,Paid,4497.00
+835,835,Wallet,Paid,1818.20
+836,836,UPI,Paid,3862.25
+837,837,Wallet,Paid,284.05
+838,838,Card,Paid,4998.00
+839,839,Wallet,Paid,269.10
+840,840,Wallet,Paid,2301.55
+841,841,Cash on Delivery,Paid,4444.30
+842,842,Card,Paid,399.00
+843,843,Card,Paid,8686.50
+844,844,Net Banking,Refunded,899.00
+845,845,Cash on Delivery,Paid,877.60
+846,846,Cash on Delivery,Paid,583.35
+847,847,Net Banking,Paid,8922.45
+848,848,Wallet,Paid,2173.15
+849,849,Card,Paid,1971.55
+850,850,Wallet,Paid,1199.20
+851,851,Wallet,Paid,1697.45
+852,852,Wallet,Paid,1349.10
+853,853,Wallet,Paid,2628.20
+854,854,Cash on Delivery,Refunded,1497.00
+855,855,Wallet,Paid,2412.35
+856,856,Card,Paid,959.20
+857,857,Net Banking,Paid,19745.45
+858,858,Card,Paid,8147.10
+859,859,UPI,Paid,2308.30
+860,860,Net Banking,Refunded,7320.85
+861,861,Wallet,Refunded,598.00
+862,862,Cash on Delivery,Paid,1899.05
+863,863,Card,Paid,3437.40
+864,864,Wallet,Paid,1278.10
+865,865,Wallet,Paid,10497.00
+866,866,Card,Paid,6998.20
+867,867,Cash on Delivery,Paid,2799.20
+868,868,Cash on Delivery,Paid,5277.10
+869,869,UPI,Paid,7341.55
+870,870,UPI,Paid,899.00
+871,871,Card,Paid,7346.10
+872,872,Net Banking,Paid,2499.00
+873,873,UPI,Refunded,1599.20
+874,874,Card,Paid,1438.40
+875,875,Wallet,Paid,4999.00
+876,876,Card,Paid,2697.00
+877,877,UPI,Paid,8061.15
+878,878,UPI,Paid,2738.20
+879,879,Wallet,Refunded,4496.20
+880,880,Card,Paid,1499.00
+881,881,UPI,Refunded,169.15
+882,882,Net Banking,Paid,399.00
+883,883,Card,Refunded,424.15
+884,884,Net Banking,Paid,1901.25
+885,885,Net Banking,Refunded,2998.00
+886,886,Cash on Delivery,Paid,1587.05
+887,887,Cash on Delivery,Paid,319.20
+888,888,Card,Paid,1102.45
+889,889,Wallet,Paid,1093.15
+890,890,Wallet,Paid,4999.00
+891,891,Card,Paid,678.05
+892,892,Cash on Delivery,Paid,7498.00
+893,893,Cash on Delivery,Paid,4253.35
+894,894,Wallet,Paid,2499.00
+895,895,Card,Paid,3998.40
+896,896,Cash on Delivery,Paid,5997.40
+897,897,Cash on Delivery,Paid,1998.20
+898,898,UPI,Paid,798.00
+899,899,Net Banking,Paid,4999.00
+900,900,Wallet,Paid,1067.15
+901,901,Wallet,Paid,424.15
+902,902,UPI,Paid,899.00
+903,903,Net Banking,Paid,3576.05
+904,904,Cash on Delivery,Paid,189.05
+905,905,Wallet,Refunded,699.00
+906,906,Card,Paid,2318.40
+907,907,Card,Paid,8615.80
+908,908,Cash on Delivery,Paid,3316.20
+909,909,Net Banking,Paid,5507.15
+910,910,Net Banking,Paid,16996.60
+911,911,Net Banking,Paid,1857.20
+912,912,Net Banking,Paid,4249.15
+913,913,Card,Paid,1473.15
+914,914,Cash on Delivery,Paid,998.00
+915,915,Wallet,Paid,1983.25
+916,916,Net Banking,Paid,3149.10
+917,917,Wallet,Paid,2112.40
+918,918,Card,Refunded,1999.00
+919,919,Card,Paid,6698.15
+920,920,Card,Paid,4999.00
+921,921,Card,Paid,10272.35
+922,922,Cash on Delivery,Paid,499.00
+923,923,Cash on Delivery,Paid,2124.15
+924,924,Card,Paid,3498.00
+925,925,Wallet,Paid,17849.15
+926,926,Wallet,Paid,10395.00
+927,927,Wallet,Paid,2097.00
+928,928,Wallet,Refunded,5897.25
+929,929,Net Banking,Paid,1175.70
+930,930,Cash on Delivery,Paid,7094.00
+931,931,Net Banking,Paid,6541.25
+932,932,Wallet,Paid,4696.00
+933,933,Cash on Delivery,Refunded,1983.20
+934,934,Card,Paid,199.00
+935,935,Net Banking,Refunded,6665.80
+936,936,UPI,Paid,3567.15
+937,937,Cash on Delivery,Refunded,159.20
+938,938,Cash on Delivery,Refunded,3057.45
+939,939,Net Banking,Paid,7296.00
+940,940,Card,Paid,2974.15
+941,941,Net Banking,Paid,318.40
+942,942,Card,Paid,4052.05
+943,943,Cash on Delivery,Refunded,6457.20
+944,944,Card,Paid,1999.00
+945,945,UPI,Paid,13295.00
+946,946,Cash on Delivery,Paid,1308.10
+947,947,Net Banking,Paid,7177.25
+948,948,Cash on Delivery,Paid,1157.20
+949,949,Cash on Delivery,Paid,15370.05
+950,950,Card,Paid,7996.60
+951,951,Net Banking,Paid,1999.00
+952,952,Card,Paid,899.00
+953,953,Card,Paid,699.00
+954,954,Card,Paid,3273.15
+955,955,Card,Paid,254.15
+956,956,UPI,Paid,1699.15
+957,957,Cash on Delivery,Paid,299.00
+958,958,Wallet,Refunded,3162.10
+959,959,Wallet,Paid,1451.15
+960,960,UPI,Paid,4749.05
+961,961,Wallet,Paid,2499.00
+962,962,Cash on Delivery,Paid,6498.00
+963,963,Card,Refunded,1466.15
+964,964,Cash on Delivery,Paid,3998.00
+965,965,Cash on Delivery,Paid,3822.45
+966,966,Cash on Delivery,Paid,2007.10
+967,967,Cash on Delivery,Paid,2799.20
+968,968,Cash on Delivery,Paid,2707.30
+969,969,Cash on Delivery,Paid,598.00
+970,970,Net Banking,Paid,3662.05
+971,971,UPI,Paid,3897.00
+972,972,Card,Paid,1999.00
+973,973,Card,Paid,2018.20
+974,974,Wallet,Paid,4499.10
+975,975,Wallet,Paid,4998.00
+976,976,Cash on Delivery,Refunded,2958.40
+977,977,Net Banking,Paid,3698.20
+978,978,Wallet,Refunded,189.05
+979,979,Card,Paid,10121.35
+980,980,Card,Paid,3822.45
+981,981,Net Banking,Refunded,1395.70
+982,982,Wallet,Paid,399.00
+983,983,Card,Paid,8420.55
+984,984,Wallet,Paid,9196.40
+985,985,Card,Paid,299.00
+986,986,Wallet,Paid,4334.40
+987,987,UPI,Refunded,13796.10
+988,988,Cash on Delivery,Paid,1992.15
+989,989,Wallet,Paid,5746.15
+990,990,UPI,Paid,2398.00
+991,991,Card,Refunded,3324.05
+992,992,UPI,Paid,3201.45
+993,993,Net Banking,Paid,3498.20
+994,994,Cash on Delivery,Paid,199.00
+995,995,Cash on Delivery,Paid,1199.20
+996,996,UPI,Paid,4698.20
+997,997,Wallet,Paid,4987.15
+998,998,Net Banking,Paid,3403.25
+999,999,UPI,Refunded,5448.15
+1000,1000,UPI,Paid,2725.65
+1001,1001,Cash on Delivery,Paid,2124.15
+1002,1002,Cash on Delivery,Paid,1898.00
+1003,1003,Wallet,Paid,2124.15
+1004,1004,UPI,Paid,20119.50
+1005,1005,Card,Paid,5293.00
+1006,1006,Wallet,Refunded,7297.00
+1007,1007,Card,Paid,7397.20
+1008,1008,Net Banking,Paid,424.15
+1009,1009,UPI,Refunded,1957.20
+1010,1010,Card,Refunded,2773.15
+1011,1011,Net Banking,Paid,6998.00
+1012,1012,UPI,Paid,4748.30
+1013,1013,Net Banking,Paid,4222.30
+1014,1014,Card,Paid,3922.15
+1015,1015,Net Banking,Paid,917.20
+1016,1016,Card,Paid,6975.10
+1017,1017,Wallet,Paid,7521.25
+1018,1018,Card,Paid,1678.10
+1019,1019,Cash on Delivery,Paid,3499.00
+1020,1020,Cash on Delivery,Refunded,5096.00
+1021,1021,Wallet,Refunded,8270.55
+1022,1022,Card,Paid,11345.50
+1023,1023,Cash on Delivery,Paid,1321.35
+1024,1024,Wallet,Paid,1497.00
+1025,1025,Wallet,Paid,3157.20
+1026,1026,UPI,Paid,1999.00
+1027,1027,UPI,Paid,3698.00
+1028,1028,UPI,Paid,3482.15
+1029,1029,Cash on Delivery,Refunded,3923.15
+1030,1030,Cash on Delivery,Paid,2897.00
+1031,1031,Net Banking,Paid,3638.05
+1032,1032,UPI,Paid,4091.45
+1033,1033,Cash on Delivery,Paid,508.30
+1034,1034,Net Banking,Refunded,284.05
+1035,1035,Wallet,Paid,6316.40
+1036,1036,Cash on Delivery,Paid,2757.10
+1037,1037,UPI,Paid,1118.40
+1038,1038,Net Banking,Paid,3798.10
+1039,1039,Card,Refunded,6342.25
+1040,1040,Card,Paid,719.20
+1041,1041,Net Banking,Refunded,269.10
+1042,1042,Wallet,Refunded,4870.15
+1043,1043,Wallet,Paid,1499.00
+1044,1044,Net Banking,Paid,2773.25
+1045,1045,Wallet,Paid,12295.20
+1046,1046,Cash on Delivery,Paid,1199.00
+1047,1047,Cash on Delivery,Paid,2643.15
+1048,1048,Card,Paid,9634.30
+1049,1049,UPI,Paid,9998.00
+1050,1050,Card,Paid,998.00
+1051,1051,UPI,Paid,299.00
+1052,1052,UPI,Paid,399.20
+1053,1053,UPI,Paid,6666.15
+1054,1054,Card,Paid,10897.00
+1055,1055,Net Banking,Refunded,2124.15
+1056,1056,Card,Paid,4987.30
+1057,1057,Card,Refunded,6946.30
+1058,1058,UPI,Paid,2124.15
+1059,1059,UPI,Paid,1058.20
+1060,1060,Cash on Delivery,Paid,7596.20
+1061,1061,Card,Paid,7026.10
+1062,1062,Net Banking,Paid,4998.00
+1063,1063,UPI,Refunded,1198.00
+1064,1064,Wallet,Paid,699.00
+1065,1065,Wallet,Paid,6048.25
+1066,1066,Cash on Delivery,Paid,8997.00
+1067,1067,Cash on Delivery,Paid,1697.00
+1068,1068,Net Banking,Paid,4998.00
+1069,1069,Wallet,Paid,6272.15
+1070,1070,Wallet,Paid,4735.20
+1071,1071,Cash on Delivery,Refunded,4498.20
+1072,1072,Cash on Delivery,Paid,872.05
+1073,1073,Wallet,Paid,1499.00
+1074,1074,Net Banking,Refunded,4721.45
+1075,1075,Wallet,Paid,3198.00
+1076,1076,Card,Paid,5198.15
+1077,1077,Wallet,Paid,3257.40
+1078,1078,Card,Paid,7406.30
+1079,1079,Wallet,Paid,5558.20
+1080,1080,Cash on Delivery,Paid,4948.15
+1081,1081,Cash on Delivery,Paid,359.10
+1082,1082,UPI,Paid,1363.15
+1083,1083,Net Banking,Paid,594.15
+1084,1084,Net Banking,Paid,2527.10
+1085,1085,Wallet,Paid,4499.10
+1086,1086,Net Banking,Paid,8467.30
+1087,1087,Wallet,Paid,1108.10
+1088,1088,Card,Paid,1258.20
+1089,1089,Card,Paid,5155.60
+1090,1090,Card,Paid,828.10
+1091,1091,Cash on Delivery,Paid,2588.25
+1092,1092,Wallet,Paid,1223.25
+1093,1093,Card,Paid,6078.10
+1094,1094,Cash on Delivery,Paid,2656.20
+1095,1095,Card,Paid,719.20
+1096,1096,UPI,Paid,698.00
+1097,1097,Card,Paid,923.15
+1098,1098,Wallet,Refunded,3098.20
+1099,1099,UPI,Paid,12395.00
+1100,1100,Net Banking,Paid,3437.60
+1101,1101,Cash on Delivery,Paid,189.05
+1102,1102,Card,Paid,5947.10
+1103,1103,UPI,Refunded,598.00
+1104,1104,Net Banking,Paid,8447.20
+1105,1105,Wallet,Paid,3448.10
+1106,1106,Net Banking,Paid,7997.20
+1107,1107,Net Banking,Paid,4897.20
+1108,1108,Net Banking,Paid,4132.45
+1109,1109,Net Banking,Paid,1398.00
+1110,1110,Wallet,Paid,5451.75
+1111,1111,Wallet,Paid,5298.20
+1112,1112,UPI,Paid,4878.25
+1113,1113,Card,Paid,1798.00
+1114,1114,Card,Paid,4697.20
+1115,1115,Card,Paid,1952.20
+1116,1116,Cash on Delivery,Paid,8245.30
+1117,1117,Net Banking,Paid,11496.00
+1118,1118,Card,Paid,3331.35
+1119,1119,Cash on Delivery,Refunded,3872.05
+1120,1120,Wallet,Paid,6845.30
+1121,1121,Cash on Delivery,Paid,5596.30
+1122,1122,Cash on Delivery,Refunded,12497.20
+1123,1123,UPI,Paid,3011.35
+1124,1124,Net Banking,Paid,5188.05
+1125,1125,Cash on Delivery,Paid,3198.15
+1126,1126,Net Banking,Paid,4499.10
+1127,1127,Cash on Delivery,Paid,1247.30
+1128,1128,Card,Paid,1548.10
+1129,1129,UPI,Paid,199.00
+1130,1130,UPI,Paid,3016.40
+1131,1131,Cash on Delivery,Paid,2499.00
+1132,1132,UPI,Paid,3149.10
+1133,1133,Cash on Delivery,Paid,4998.00
+1134,1134,Wallet,Paid,2825.30
+1135,1135,Wallet,Paid,7715.20
+1136,1136,Cash on Delivery,Paid,809.10
+1137,1137,UPI,Paid,7196.20
+1138,1138,Cash on Delivery,Refunded,6808.45
+1139,1139,UPI,Paid,3898.00
+1140,1140,Net Banking,Paid,899.00
+1141,1141,Card,Refunded,2499.00
+1142,1142,Card,Paid,1606.40
+1143,1143,UPI,Paid,5998.00
+1144,1144,Wallet,Paid,3915.20
+1145,1145,Cash on Delivery,Refunded,10497.00
+1146,1146,Wallet,Paid,719.20
+1147,1147,Card,Paid,8447.30
+1148,1148,Net Banking,Refunded,4267.30
+1149,1149,Cash on Delivery,Paid,3149.10
+1150,1150,Cash on Delivery,Paid,16496.00
+1151,1151,Net Banking,Paid,1798.00
+1152,1152,Cash on Delivery,Refunded,1349.10
+1153,1153,Wallet,Refunded,1499.00
+1154,1154,Wallet,Paid,9421.45
+1155,1155,Card,Paid,5207.50
+1156,1156,Wallet,Paid,3172.05
+1157,1157,Cash on Delivery,Paid,699.00
+1158,1158,Cash on Delivery,Refunded,1963.15
+1159,1159,Net Banking,Paid,7748.15
+1160,1160,Net Banking,Paid,4437.20
+1161,1161,Wallet,Paid,899.00
+1162,1162,Card,Paid,1053.05
+1163,1163,Cash on Delivery,Paid,4452.25
+1164,1164,Net Banking,Paid,1445.70
+1165,1165,Wallet,Paid,9436.55
+1166,1166,Net Banking,Paid,5437.25
+1167,1167,Card,Paid,11195.10
+1168,1168,Cash on Delivery,Paid,5897.40
+1169,1169,Net Banking,Refunded,399.00
+1170,1170,Cash on Delivery,Paid,10896.40
+1171,1171,Card,Refunded,798.00
+1172,1172,UPI,Paid,2996.00
+1173,1173,Net Banking,Paid,2499.00
+1174,1174,Card,Paid,499.00
+1175,1175,UPI,Paid,6946.10
+1176,1176,Wallet,Refunded,299.00
+1177,1177,Cash on Delivery,Paid,5097.45
+1178,1178,UPI,Paid,7748.15
+1179,1179,Net Banking,Paid,699.00
+1180,1180,Wallet,Paid,1618.20
+1181,1181,UPI,Paid,10795.30
+1182,1182,Wallet,Paid,3998.40
+1183,1183,Net Banking,Paid,2198.00
+1184,1184,Card,Paid,7787.20
+1185,1185,Net Banking,Paid,3499.00
+1186,1186,Card,Refunded,2973.05
+1187,1187,Cash on Delivery,Paid,2499.00
+1188,1188,UPI,Refunded,4917.25
+1189,1189,Net Banking,Paid,798.40
+1190,1190,Wallet,Paid,2303.25
+1191,1191,Card,Refunded,2518.15
+1192,1192,Wallet,Paid,3998.40
+1193,1193,Cash on Delivery,Paid,3653.25
+1194,1194,Card,Paid,284.05
+1195,1195,Wallet,Paid,4217.30
+1196,1196,Net Banking,Refunded,854.05
+1197,1197,Card,Refunded,2913.15
+1198,1198,Cash on Delivery,Paid,699.00
+1199,1199,UPI,Refunded,9998.00
+1200,1200,Wallet,Refunded,6897.10
+1201,1201,UPI,Paid,8171.15
+1202,1202,Wallet,Paid,1699.15
+1203,1203,Wallet,Paid,4073.35
+1204,1204,Cash on Delivery,Paid,8998.20
+1205,1205,Net Banking,Paid,6121.15
+1206,1206,Card,Refunded,9785.50
+1207,1207,Card,Paid,478.10
+1208,1208,Card,Paid,757.20
+1209,1209,Cash on Delivery,Paid,3456.30
+1210,1210,Wallet,Paid,2623.25
+1211,1211,Cash on Delivery,Refunded,5797.20
+1212,1212,Card,Paid,2698.00
+1213,1213,Net Banking,Paid,1999.20
+1214,1214,UPI,Paid,5396.40
+1215,1215,Card,Paid,4497.00
+1216,1216,Wallet,Paid,4215.60
+1217,1217,Net Banking,Paid,1499.00
+1218,1218,Cash on Delivery,Paid,4695.00
+1219,1219,UPI,Paid,3499.00
+1220,1220,Cash on Delivery,Paid,5612.30
+1221,1221,Card,Paid,1699.15
+1222,1222,Cash on Delivery,Paid,1499.00
+1223,1223,Net Banking,Paid,179.10
+1224,1224,Card,Paid,1998.40
+1225,1225,Wallet,Paid,7370.45
+1226,1226,Net Banking,Paid,1199.00
+1227,1227,Net Banking,Paid,1772.05
+1228,1228,UPI,Paid,9748.05
+1229,1229,Card,Paid,2323.15
+1230,1230,Cash on Delivery,Paid,1328.10
+1231,1231,Net Banking,Paid,848.30
+1232,1232,Cash on Delivery,Paid,3948.10
+1233,1233,Card,Paid,7998.40
+1234,1234,Cash on Delivery,Paid,3198.00
+1235,1235,Wallet,Paid,2548.30
+1236,1236,Card,Paid,2197.20
+1237,1237,Cash on Delivery,Paid,8771.35
+1238,1238,Wallet,Paid,2398.40
+1239,1239,Wallet,Refunded,3746.10
+1240,1240,UPI,Paid,7998.40
+1241,1241,Cash on Delivery,Paid,9996.20
+1242,1242,Wallet,Paid,4997.20
+1243,1243,Cash on Delivery,Refunded,2713.20
+1244,1244,Wallet,Paid,1640.25
+1245,1245,Cash on Delivery,Paid,3896.10
+1246,1246,Card,Paid,6272.15
+1247,1247,Net Banking,Paid,1961.35
+1248,1248,Cash on Delivery,Paid,2445.10
+1249,1249,Net Banking,Paid,7226.10
+1250,1250,UPI,Refunded,379.05
+1251,1251,Wallet,Paid,2692.25
+1252,1252,Wallet,Paid,5897.20
+1253,1253,Net Banking,Paid,4977.45
+1254,1254,Card,Paid,6297.10
+1255,1255,Net Banking,Paid,9998.00
+1256,1256,Wallet,Refunded,3247.10
+1257,1257,Net Banking,Refunded,5800.45
+1258,1258,Net Banking,Paid,8175.30
+1259,1259,Card,Paid,4597.20
+1260,1260,Wallet,Paid,2578.10
+1261,1261,UPI,Refunded,1896.00
+1262,1262,Cash on Delivery,Paid,2757.20
+1263,1263,Cash on Delivery,Refunded,8806.30
+1264,1264,UPI,Paid,4499.10
+1265,1265,UPI,Paid,4749.05
+1266,1266,Net Banking,Paid,598.00
+1267,1267,Card,Paid,3316.20
+1268,1268,Card,Paid,6697.30
+1269,1269,Card,Paid,13870.25
+1270,1270,UPI,Paid,1899.05
+1271,1271,Net Banking,Paid,474.05
+1272,1272,Net Banking,Paid,3507.20
+1273,1273,Wallet,Paid,3499.00
+1274,1274,Wallet,Paid,2518.20
+1275,1275,UPI,Paid,269.10
+1276,1276,Net Banking,Paid,8797.30
+1277,1277,Net Banking,Paid,15771.25
+1278,1278,Card,Paid,5697.00
+1279,1279,UPI,Paid,9272.55
+1280,1280,Cash on Delivery,Paid,2076.30
+1281,1281,UPI,Refunded,4472.45
+1282,1282,UPI,Paid,2483.25
+1283,1283,UPI,Paid,2998.00
+1284,1284,Card,Paid,6502.10
+1285,1285,Wallet,Paid,2398.00
+1286,1286,Cash on Delivery,Paid,2951.05
+1287,1287,Net Banking,Refunded,6225.20
+1288,1288,Cash on Delivery,Paid,8998.20
+1289,1289,Cash on Delivery,Paid,1199.20
+1290,1290,UPI,Refunded,2738.25
+1291,1291,Cash on Delivery,Paid,4997.20
+1292,1292,Card,Paid,5829.55
+1293,1293,Card,Paid,4499.10
+1294,1294,Wallet,Paid,339.15
+1295,1295,UPI,Paid,398.00
+1296,1296,Card,Paid,3947.10
+1297,1297,Card,Refunded,3999.20
+1298,1298,Card,Paid,2052.15
+1299,1299,Cash on Delivery,Paid,7497.00
+1300,1300,Cash on Delivery,Paid,5178.45
+1301,1301,Net Banking,Refunded,2048.10
+1302,1302,Net Banking,Refunded,4695.20
+1303,1303,Cash on Delivery,Refunded,2616.20
+1304,1304,UPI,Paid,1499.00
+1305,1305,Cash on Delivery,Paid,1999.20
+1306,1306,Net Banking,Refunded,1798.00
+1307,1307,Wallet,Paid,6372.45
+1308,1308,UPI,Refunded,1472.05
+1309,1309,Net Banking,Refunded,1799.10
+1310,1310,Cash on Delivery,Paid,699.00
+1311,1311,UPI,Paid,199.00
+1312,1312,Cash on Delivery,Paid,8203.30
+1313,1313,Net Banking,Refunded,9621.15
+1314,1314,Card,Paid,1999.20
+1315,1315,Wallet,Paid,5498.00
+1316,1316,Wallet,Paid,379.05
+1317,1317,Wallet,Paid,764.15
+1318,1318,Wallet,Paid,1799.10
+1319,1319,UPI,Paid,1647.10
+1320,1320,UPI,Refunded,948.10
+1321,1321,Net Banking,Refunded,4497.00
+1322,1322,UPI,Refunded,1019.15
+1323,1323,Wallet,Paid,3417.55
+1324,1324,UPI,Paid,1798.00
+1325,1325,Wallet,Paid,5295.00
+1326,1326,Card,Refunded,2499.00
+1327,1327,Net Banking,Paid,4146.50
+1328,1328,Net Banking,Paid,424.15
+1329,1329,Net Banking,Paid,4316.40
+1330,1330,Card,Paid,3998.40
+1331,1331,Wallet,Paid,538.20
+1332,1332,Card,Paid,4627.10
+1333,1333,Card,Paid,538.20
+1334,1334,UPI,Paid,4377.10
+1335,1335,Wallet,Paid,1987.50
+1336,1336,UPI,Paid,4499.10
+1337,1337,Card,Refunded,899.00
+1338,1338,UPI,Paid,899.00
+1339,1339,Card,Paid,7497.00
+1340,1340,UPI,Paid,5253.15
+1341,1341,Wallet,Paid,3342.45
+1342,1342,Net Banking,Refunded,538.20
+1343,1343,UPI,Refunded,2745.30
+1344,1344,Wallet,Refunded,8997.00
+1345,1345,Cash on Delivery,Refunded,3783.25
+1346,1346,UPI,Paid,1999.00
+1347,1347,Wallet,Paid,7222.10
+1348,1348,Net Banking,Paid,9921.30
+1349,1349,Cash on Delivery,Paid,5947.15
+1350,1350,Net Banking,Paid,2898.00
+1351,1351,Wallet,Paid,1999.20
+1352,1352,Cash on Delivery,Paid,199.00
+1353,1353,Net Banking,Paid,854.05
+1354,1354,Cash on Delivery,Paid,4116.40
+1355,1355,UPI,Refunded,499.00
+1356,1356,UPI,Refunded,2006.20
+1357,1357,Card,Paid,4998.10
+1358,1358,UPI,Paid,2098.20
+1359,1359,Net Banking,Paid,474.05
+1360,1360,UPI,Paid,7386.70
+1361,1361,UPI,Paid,699.00
+1362,1362,UPI,Paid,898.20
+1363,1363,Card,Paid,3596.15
+1364,1364,Net Banking,Paid,299.00
+1365,1365,Card,Paid,9498.10
+1366,1366,Wallet,Paid,4999.00
+1367,1367,Card,Paid,7946.30
+1368,1368,Cash on Delivery,Paid,3273.15
+1369,1369,Cash on Delivery,Refunded,2548.30
+1370,1370,Wallet,Paid,4249.15
+1371,1371,Card,Refunded,2616.35
+1372,1372,Wallet,Paid,7022.25
+1373,1373,Net Banking,Paid,11370.45
+1374,1374,UPI,Paid,4657.20
+1375,1375,Cash on Delivery,Paid,998.00
+1376,1376,Net Banking,Paid,1353.05
+1377,1377,Card,Paid,2499.00
+1378,1378,Net Banking,Paid,899.00
+1379,1379,Cash on Delivery,Paid,499.00
+1380,1380,Wallet,Refunded,6497.40
+1381,1381,UPI,Paid,1347.30
+1382,1382,Wallet,Refunded,4218.20
+1383,1383,Net Banking,Paid,3082.35
+1384,1384,Card,Paid,5572.35
+1385,1385,Net Banking,Paid,14596.45
+1386,1386,Cash on Delivery,Paid,1699.15
+1387,1387,Net Banking,Refunded,3173.20
+1388,1388,Wallet,Paid,299.00
+1389,1389,UPI,Paid,10795.20
+1390,1390,UPI,Paid,2303.25
+1391,1391,Card,Refunded,699.00
+1392,1392,Wallet,Paid,2797.40
+1393,1393,Card,Paid,6995.60
+1394,1394,Net Banking,Paid,10045.70
+1395,1395,UPI,Paid,2572.55
+1396,1396,Card,Paid,499.00
+1397,1397,Net Banking,Refunded,3148.10
+1398,1398,Card,Paid,2996.20
+1399,1399,Wallet,Paid,269.10
+1400,1400,Net Banking,Paid,5397.00
+1401,1401,Cash on Delivery,Paid,7416.25
+1402,1402,Wallet,Paid,1897.00
+1403,1403,Cash on Delivery,Paid,664.05
+1404,1404,Wallet,Paid,1828.10
+1405,1405,Cash on Delivery,Paid,2423.15
+1406,1406,Net Banking,Paid,2257.25
+1407,1407,Card,Paid,2847.30
+1408,1408,Wallet,Paid,2072.05
+1409,1409,Card,Paid,3598.20
+1410,1410,Cash on Delivery,Paid,7653.75
+1411,1411,Cash on Delivery,Paid,5296.40
+1412,1412,Cash on Delivery,Paid,3312.20
+1413,1413,Net Banking,Paid,1899.05
+1414,1414,Net Banking,Refunded,8998.20
+1415,1415,UPI,Paid,9247.10
+1416,1416,Card,Paid,1043.25
+1417,1417,Cash on Delivery,Paid,9497.15
+1418,1418,UPI,Paid,1599.20
+1419,1419,Cash on Delivery,Paid,3472.15
+1420,1420,Card,Paid,1753.05
+1421,1421,Card,Paid,1079.10
+1422,1422,UPI,Paid,159.20
+1423,1423,UPI,Paid,6695.60
+1424,1424,Net Banking,Paid,3308.10
+1425,1425,UPI,Paid,991.30
+1426,1426,UPI,Paid,254.15
+1427,1427,Net Banking,Paid,1223.25
+1428,1428,Wallet,Paid,7271.45
+1429,1429,Card,Paid,809.10
+1430,1430,UPI,Paid,1798.00
+1431,1431,Wallet,Paid,3998.20
+1432,1432,Net Banking,Paid,3927.15
+1433,1433,UPI,Paid,4998.00
+1434,1434,Net Banking,Paid,3798.10
+1435,1435,Cash on Delivery,Paid,2921.05
+1436,1436,Card,Paid,9998.00
+1437,1437,Wallet,Paid,1306.30
+1438,1438,Card,Refunded,6748.25
+1439,1439,Net Banking,Paid,1458.20
+1440,1440,UPI,Paid,898.00
+1441,1441,Net Banking,Refunded,1907.30
+1442,1442,Net Banking,Paid,2249.10
+1443,1443,Cash on Delivery,Paid,3042.25
+1444,1444,Wallet,Paid,2516.20
+1445,1445,Wallet,Paid,269.10
+1446,1446,Cash on Delivery,Paid,2597.00
+1447,1447,Net Banking,Refunded,3999.20
+1448,1448,Wallet,Paid,897.00
+1449,1449,Wallet,Paid,4249.15
+1450,1450,Wallet,Paid,9114.80
+1451,1451,Card,Paid,918.30
+1452,1452,UPI,Paid,5896.30
+1453,1453,Net Banking,Refunded,4698.20
+1454,1454,Net Banking,Paid,6187.30
+1455,1455,Wallet,Paid,9145.30
+1456,1456,Cash on Delivery,Refunded,598.20
+1457,1457,Cash on Delivery,Refunded,6011.25
+1458,1458,Net Banking,Paid,1177.10
+1459,1459,Net Banking,Paid,3896.10
+1460,1460,Cash on Delivery,Paid,3198.00
+1461,1461,Net Banking,Paid,399.00
+1462,1462,Card,Refunded,269.10
+1463,1463,UPI,Paid,3531.50
+1464,1464,Cash on Delivery,Paid,2499.00
+1465,1465,Net Banking,Paid,3498.00
+1466,1466,UPI,Paid,5722.15
+1467,1467,Net Banking,Paid,809.10
+1468,1468,UPI,Paid,4498.20
+1469,1469,Card,Paid,3577.30
+1470,1470,Wallet,Refunded,6497.00
+1471,1471,Wallet,Paid,3149.10
+1472,1472,UPI,Paid,13590.55
+1473,1473,Card,Paid,809.10
+1474,1474,Net Banking,Paid,899.00
+1475,1475,Net Banking,Paid,7497.00
+1476,1476,Net Banking,Paid,3837.15
+1477,1477,Card,Paid,1999.00
+1478,1478,UPI,Paid,6997.25
+1479,1479,UPI,Paid,2607.10
+1480,1480,UPI,Paid,3416.40
+1481,1481,Net Banking,Paid,538.20
+1482,1482,UPI,Paid,899.00
+1483,1483,Card,Paid,499.00
+1484,1484,Card,Paid,7895.20
+1485,1485,Wallet,Paid,8025.70
+1486,1486,Cash on Delivery,Paid,10297.00
+1487,1487,Card,Paid,399.00
+1488,1488,Wallet,Paid,1499.00
+1489,1489,Wallet,Paid,5496.20
+1490,1490,UPI,Paid,398.00
+1491,1491,UPI,Paid,1139.05
+1492,1492,Card,Paid,11296.10
+1493,1493,Net Banking,Paid,2998.00
+1494,1494,Wallet,Paid,4972.25
+1495,1495,Card,Paid,3324.05
+1496,1496,Wallet,Paid,1648.10
+1497,1497,Cash on Delivery,Paid,11095.20
+1498,1498,Wallet,Paid,3379.15
+1499,1499,Cash on Delivery,Paid,4176.60
+1500,1500,Cash on Delivery,Paid,2027.30
+1501,1501,Net Banking,Paid,2374.05
+1502,1502,Cash on Delivery,Paid,2499.00
+1503,1503,UPI,Paid,4749.05
+1504,1504,UPI,Refunded,1102.45
+1505,1505,Cash on Delivery,Paid,8396.15
+1506,1506,Net Banking,Paid,199.00
+1507,1507,Wallet,Paid,10215.30
+1508,1508,Card,Paid,11997.20
+1509,1509,Cash on Delivery,Paid,6998.00
+1510,1510,Cash on Delivery,Paid,339.15
+1511,1511,Card,Paid,1877.10
+1512,1512,Net Banking,Paid,1998.20
+1513,1513,Cash on Delivery,Paid,4999.00
+1514,1514,Net Banking,Paid,916.60
+1515,1515,Net Banking,Paid,7998.40
+1516,1516,Cash on Delivery,Paid,12944.30
+1517,1517,Card,Paid,997.20
+1518,1518,Cash on Delivery,Paid,13856.10
+1519,1519,Wallet,Paid,1999.00
+1520,1520,Net Banking,Paid,4982.25
+1521,1521,Wallet,Paid,748.10
+1522,1522,Card,Paid,2499.00
+1523,1523,Net Banking,Paid,3098.20
+1524,1524,Cash on Delivery,Paid,1197.00
+1525,1525,Wallet,Paid,3748.10
+1526,1526,Cash on Delivery,Paid,948.10
+1527,1527,Net Banking,Paid,5796.30
+1528,1528,Cash on Delivery,Paid,3149.10
+1529,1529,Net Banking,Paid,449.10
+1530,1530,UPI,Paid,1499.00
+1531,1531,Net Banking,Paid,5316.45
+1532,1532,UPI,Refunded,3947.10
+1533,1533,Wallet,Paid,2281.25
+1534,1534,Wallet,Paid,1424.05
+1535,1535,Cash on Delivery,Paid,189.05
+1536,1536,UPI,Paid,4897.20
+1537,1537,Cash on Delivery,Paid,2228.30
+1538,1538,Card,Paid,9640.25
+1539,1539,Net Banking,Paid,3798.10
+1540,1540,Cash on Delivery,Paid,13090.45
+1541,1541,UPI,Paid,3999.20
+1542,1542,Wallet,Paid,4999.00
+1543,1543,UPI,Paid,15696.00
+1544,1544,Net Banking,Paid,1363.05
+1545,1545,Cash on Delivery,Paid,2848.10
+1546,1546,Cash on Delivery,Paid,6627.10
+1547,1547,UPI,Paid,11210.65
+1548,1548,UPI,Paid,2142.15
+1549,1549,UPI,Refunded,5592.15
+1550,1550,UPI,Paid,3064.60
+1551,1551,UPI,Paid,169.15
+1552,1552,Net Banking,Paid,6696.40
+1553,1553,UPI,Paid,3499.00
+1554,1554,Wallet,Paid,3606.10
+1555,1555,Wallet,Paid,2648.10
+1556,1556,UPI,Paid,1798.00
+1557,1557,Cash on Delivery,Paid,4999.00
+1558,1558,Net Banking,Paid,3218.20
+1559,1559,Card,Paid,3425.40
+1560,1560,Card,Paid,6395.40
+1561,1561,Cash on Delivery,Paid,1139.05
+1562,1562,Wallet,Paid,8225.40
+1563,1563,Cash on Delivery,Paid,10796.55
+1564,1564,Wallet,Paid,1663.15
+1565,1565,Cash on Delivery,Paid,4473.15
+1566,1566,Wallet,Paid,998.00
+1567,1567,UPI,Paid,2498.00
+1568,1568,Net Banking,Paid,19245.15
+1569,1569,Card,Paid,4377.45
+1570,1570,UPI,Paid,6395.10
+1571,1571,Net Banking,Paid,1773.15
+1572,1572,UPI,Paid,3097.00
+1573,1573,Wallet,Refunded,6996.10
+1574,1574,UPI,Paid,1358.20
+1575,1575,UPI,Paid,3297.00
+1576,1576,Wallet,Paid,6326.10
+1577,1577,Net Banking,Paid,1957.40
+1578,1578,Card,Paid,6198.00
+1579,1579,Card,Paid,179.10
+1580,1580,Wallet,Paid,12721.55
+1581,1581,Card,Paid,752.15
+1582,1582,Card,Paid,3597.60
+1583,1583,Cash on Delivery,Paid,2936.40
+1584,1584,UPI,Paid,424.15
+1585,1585,Card,Refunded,179.10
+1586,1586,UPI,Paid,699.00
+1587,1587,Wallet,Paid,6296.20
+1588,1588,Net Banking,Paid,3499.00
+1589,1589,Net Banking,Paid,5045.60
+1590,1590,Cash on Delivery,Paid,899.00
+1591,1591,Wallet,Paid,2516.40
+1592,1592,Card,Paid,2499.00
+1593,1593,Net Banking,Paid,3847.15
+1594,1594,Cash on Delivery,Paid,11480.05
+1595,1595,Net Banking,Paid,1899.05
+1596,1596,Card,Paid,3022.35
+1597,1597,Wallet,Paid,698.00
+1598,1598,Net Banking,Paid,3516.40
+1599,1599,Card,Paid,638.40
+1600,1600,Cash on Delivery,Paid,1499.00
+1601,1601,UPI,Paid,7846.10
+1602,1602,Card,Paid,319.20
+1603,1603,Card,Paid,1424.05
+1604,1604,Net Banking,Refunded,559.20
+1605,1605,Cash on Delivery,Paid,6372.45
+1606,1606,Wallet,Paid,1599.20
+1607,1607,Cash on Delivery,Paid,7646.35
+1608,1608,Net Banking,Paid,10591.15
+1609,1609,Wallet,Paid,4297.00
+1610,1610,Cash on Delivery,Paid,10846.50
+1611,1611,Net Banking,Refunded,6815.20
+1612,1612,Cash on Delivery,Paid,358.20
+1613,1613,Net Banking,Paid,3499.00
+1614,1614,UPI,Paid,9998.00
+1615,1615,Wallet,Paid,2097.00
+1616,1616,Cash on Delivery,Paid,4797.20
+1617,1617,Wallet,Paid,3398.00
+1618,1618,Net Banking,Paid,3998.00
+1619,1619,Cash on Delivery,Paid,3118.40
+1620,1620,Cash on Delivery,Refunded,3499.00
+1621,1621,Wallet,Paid,5998.00
+1622,1622,Cash on Delivery,Paid,3998.00
+1623,1623,Cash on Delivery,Refunded,4147.50
+1624,1624,Net Banking,Refunded,14495.60
+1625,1625,Cash on Delivery,Paid,2937.20
+1626,1626,UPI,Paid,1499.00
+1627,1627,UPI,Paid,4822.35
+1628,1628,UPI,Paid,1662.05
+1629,1629,Wallet,Refunded,3698.00
+1630,1630,Card,Paid,2374.05
+1631,1631,Net Banking,Paid,3198.00
+1632,1632,UPI,Paid,9998.00
+1633,1633,Cash on Delivery,Paid,3447.10
+1634,1634,Net Banking,Paid,398.00
+1635,1635,UPI,Paid,4498.00
+1636,1636,Cash on Delivery,Refunded,449.10
+1637,1637,Cash on Delivery,Refunded,1326.10
+1638,1638,Cash on Delivery,Refunded,10194.00
+1639,1639,Wallet,Paid,10275.30
+1640,1640,Card,Paid,6297.10
+1641,1641,UPI,Paid,3998.00
+1642,1642,Wallet,Paid,2499.00
+1643,1643,Wallet,Paid,358.20
+1644,1644,UPI,Paid,11696.10
+1645,1645,Card,Paid,652.15
+1646,1646,UPI,Refunded,8472.35
+1647,1647,Cash on Delivery,Refunded,3597.00
+1648,1648,Card,Paid,13495.00
+1649,1649,UPI,Paid,1806.50
+1650,1650,Cash on Delivery,Paid,2637.60
+1651,1651,Wallet,Paid,16996.00
+1652,1652,Card,Paid,10915.40
+1653,1653,Cash on Delivery,Paid,1992.35
+1654,1654,Card,Paid,1599.20
+1655,1655,UPI,Paid,10696.40
+1656,1656,Net Banking,Paid,13036.10
+1657,1657,Net Banking,Paid,3499.00
+1658,1658,Cash on Delivery,Paid,474.05
+1659,1659,Card,Paid,299.00
+1660,1660,Wallet,Paid,899.00
+1661,1661,Cash on Delivery,Paid,2278.10
+1662,1662,UPI,Paid,4358.30
+1663,1663,Cash on Delivery,Paid,2142.20
+1664,1664,Net Banking,Paid,4498.00
+1665,1665,UPI,Refunded,4999.00
+1666,1666,Cash on Delivery,Paid,8807.50
+1667,1667,Card,Paid,1678.10
+1668,1668,Cash on Delivery,Paid,379.05
+1669,1669,Wallet,Paid,5948.30
+1670,1670,Card,Paid,899.00
+1671,1671,UPI,Paid,2374.05
+1672,1672,Cash on Delivery,Paid,9956.70
+1673,1673,Cash on Delivery,Paid,3768.10
+1674,1674,Card,Paid,7446.10
+1675,1675,Wallet,Paid,1999.00
+1676,1676,Wallet,Refunded,11495.00
+1677,1677,UPI,Paid,5146.10
+1678,1678,Wallet,Paid,7521.25
+1679,1679,Cash on Delivery,Paid,3999.20
+1680,1680,Cash on Delivery,Paid,5283.05
+1681,1681,Card,Paid,498.00
+1682,1682,Card,Paid,399.00
+1683,1683,Net Banking,Paid,3736.30
+1684,1684,Card,Paid,3198.40
+1685,1685,Wallet,Paid,5597.00
+1686,1686,Card,Paid,2738.20
+1687,1687,Cash on Delivery,Paid,6825.10
+1688,1688,Cash on Delivery,Paid,13171.15
+1689,1689,Net Banking,Paid,199.00
+1690,1690,Wallet,Paid,284.05
+1691,1691,UPI,Refunded,5358.10
+1692,1692,Net Banking,Paid,2437.50
+1693,1693,Wallet,Paid,13171.60
+1694,1694,Net Banking,Paid,2998.00
+1695,1695,UPI,Paid,1274.15
+1696,1696,Net Banking,Paid,4136.50
+1697,1697,Cash on Delivery,Paid,2688.05
+1698,1698,Wallet,Paid,1516.20
+1699,1699,Card,Refunded,1999.20
+1700,1700,Card,Paid,899.00
+1701,1701,UPI,Paid,3324.05
+1702,1702,Net Banking,Paid,1698.30
+1703,1703,UPI,Paid,2098.15
+1704,1704,UPI,Refunded,7422.15
+1705,1705,Net Banking,Paid,4999.00
+1706,1706,Net Banking,Paid,3746.55
+1707,1707,Net Banking,Refunded,22495.50
+1708,1708,Card,Refunded,7362.35
+1709,1709,Net Banking,Paid,2713.20
+1710,1710,Wallet,Refunded,809.10
+1711,1711,Card,Paid,809.10
+1712,1712,Cash on Delivery,Paid,3198.00
+1713,1713,Wallet,Paid,3667.10
+1714,1714,Wallet,Paid,3973.05
+1715,1715,Net Banking,Refunded,7521.35
+1716,1716,Card,Paid,4506.50
+1717,1717,Cash on Delivery,Paid,159.20
+1718,1718,Net Banking,Paid,2897.40
+1719,1719,Net Banking,Refunded,1123.25
+1720,1720,Net Banking,Paid,1349.10
+1721,1721,Card,Refunded,299.00
+1722,1722,Net Banking,Refunded,7794.00
+1723,1723,UPI,Paid,4999.00
+1724,1724,Card,Paid,8574.45
+1725,1725,UPI,Paid,4947.30
+1726,1726,UPI,Paid,3736.30
+1727,1727,Cash on Delivery,Refunded,1323.15
+1728,1728,Wallet,Paid,998.00
+1729,1729,Card,Paid,1192.25
+1730,1730,UPI,Paid,1598.00
+1731,1731,Cash on Delivery,Paid,1896.20
+1732,1732,Net Banking,Paid,12665.45
+1733,1733,Cash on Delivery,Paid,1032.15
+1734,1734,Wallet,Paid,4225.20
+1735,1735,Wallet,Paid,3897.40
+1736,1736,Net Banking,Paid,998.00
+1737,1737,UPI,Paid,2838.15
+1738,1738,Card,Paid,1999.20
+1739,1739,Cash on Delivery,Paid,1798.00
+1740,1740,Card,Paid,7797.00
+1741,1741,Net Banking,Paid,2374.05
+1742,1742,Cash on Delivery,Refunded,6616.35
+1743,1743,Net Banking,Refunded,5467.35
+1744,1744,Wallet,Refunded,629.10
+1745,1745,UPI,Refunded,10697.30
+1746,1746,UPI,Refunded,1798.00
+1747,1747,Card,Paid,4999.00
+1748,1748,Wallet,Paid,6896.15
+1749,1749,Wallet,Paid,5476.25
+1750,1750,Cash on Delivery,Paid,10346.25
+1751,1751,Cash on Delivery,Paid,11096.20
+1752,1752,UPI,Paid,3517.60
+1753,1753,Wallet,Paid,4998.00
+1754,1754,UPI,Paid,6521.05
+1755,1755,Cash on Delivery,Paid,997.20
+1756,1756,UPI,Paid,3652.45
+1757,1757,Cash on Delivery,Paid,758.10
+1758,1758,Cash on Delivery,Paid,5647.20
+1759,1759,Cash on Delivery,Paid,798.00
+1760,1760,Card,Paid,809.10
+1761,1761,UPI,Paid,6371.35
+1762,1762,Net Banking,Paid,15870.55
+1763,1763,Card,Paid,4462.30
+1764,1764,Wallet,Refunded,1783.05
+1765,1765,Wallet,Refunded,4497.00
+1766,1766,Wallet,Paid,17494.20
+1767,1767,Cash on Delivery,Paid,1274.15
+1768,1768,Wallet,Refunded,2192.25
+1769,1769,Card,Paid,4999.00
+1770,1770,UPI,Paid,3461.35
+1771,1771,Card,Paid,3871.25
+1772,1772,Wallet,Refunded,11072.20
+1773,1773,UPI,Paid,4988.25
+1774,1774,Wallet,Paid,8075.40
+1775,1775,Wallet,Refunded,4773.25
+1776,1776,Wallet,Refunded,1231.35
+1777,1777,UPI,Paid,3998.00
+1778,1778,Card,Refunded,8312.25
+1779,1779,Card,Paid,4047.20
+1780,1780,Card,Paid,1252.15
+1781,1781,UPI,Paid,6557.60
+1782,1782,Wallet,Paid,7506.30
+1783,1783,UPI,Paid,4998.00
+1784,1784,Wallet,Paid,3783.05
+1785,1785,Wallet,Paid,5698.00
+1786,1786,UPI,Paid,2499.00
+1787,1787,Wallet,Paid,15161.15
+1788,1788,Wallet,Paid,1398.00
+1789,1789,Net Banking,Paid,3846.10
+1790,1790,UPI,Paid,4557.20
+1791,1791,Card,Paid,5367.55
+1792,1792,Net Banking,Paid,5347.10
+1793,1793,Wallet,Paid,963.05
+1794,1794,Wallet,Paid,4999.00
+1795,1795,UPI,Paid,4998.00
+1796,1796,Card,Paid,2339.45
+1797,1797,Cash on Delivery,Refunded,4196.00
+1798,1798,UPI,Paid,7237.20
+1799,1799,Net Banking,Refunded,3998.00
+1800,1800,Card,Paid,2799.20
+1801,1801,Cash on Delivery,Paid,199.00
+1802,1802,Cash on Delivery,Paid,10922.15
+1803,1803,Wallet,Paid,11821.35
+1804,1804,Cash on Delivery,Paid,4456.40
+1805,1805,UPI,Paid,1327.30
+1806,1806,UPI,Paid,269.10
+1807,1807,Cash on Delivery,Paid,4676.10
+1808,1808,Card,Refunded,4920.75
+1809,1809,Card,Paid,3797.00
+1810,1810,UPI,Paid,4498.20
+1811,1811,Card,Paid,11997.10
+1812,1812,Cash on Delivery,Paid,1776.10
+1813,1813,UPI,Paid,2841.45
+1814,1814,Cash on Delivery,Paid,1677.60
+1815,1815,Wallet,Paid,1999.00
+1816,1816,Cash on Delivery,Paid,3037.15
+1817,1817,Card,Paid,3897.40
+1818,1818,Card,Paid,4749.05
+1819,1819,Card,Paid,899.00
+1820,1820,Cash on Delivery,Refunded,2948.10
+1821,1821,Wallet,Paid,4865.25
+1822,1822,Net Banking,Paid,2597.35
+1823,1823,UPI,Paid,10845.55
+1824,1824,Card,Paid,2517.20
+1825,1825,Wallet,Paid,4248.30
+1826,1826,Net Banking,Paid,1153.15
+1827,1827,UPI,Paid,1398.00
+1828,1828,Cash on Delivery,Paid,3652.45
+1829,1829,Cash on Delivery,Paid,7346.10
+1830,1830,UPI,Refunded,9297.10
+1831,1831,Cash on Delivery,Paid,5997.00
+1832,1832,UPI,Refunded,1398.00
+1833,1833,Net Banking,Paid,398.00
+1834,1834,Wallet,Refunded,3915.40
+1835,1835,Cash on Delivery,Paid,809.10
+1836,1836,UPI,Paid,398.00
+1837,1837,Wallet,Paid,1863.05
+1838,1838,UPI,Refunded,10716.20
+1839,1839,Cash on Delivery,Paid,898.20
+1840,1840,UPI,Paid,2499.00
+1841,1841,Net Banking,Paid,4749.05
+1842,1842,Wallet,Paid,1398.00
+1843,1843,Card,Paid,2697.40
+1844,1844,UPI,Paid,16995.20
+1845,1845,UPI,Paid,4999.00
+1846,1846,Cash on Delivery,Paid,2246.30
+1847,1847,Card,Paid,3766.45
+1848,1848,Net Banking,Paid,6701.65
+1849,1849,Wallet,Paid,1118.40
+1850,1850,UPI,Refunded,2499.00
+1851,1851,Wallet,Paid,8197.40
+1852,1852,Cash on Delivery,Refunded,2197.00
+1853,1853,UPI,Paid,199.00
+1854,1854,Net Banking,Paid,5557.20
+1855,1855,UPI,Paid,9997.00
+1856,1856,Card,Paid,2416.45
+1857,1857,Cash on Delivery,Refunded,6271.35
+1858,1858,Card,Paid,1899.05
+1859,1859,Card,Paid,2597.00
+1860,1860,UPI,Paid,6273.15
+1861,1861,Cash on Delivery,Paid,3307.20
+1862,1862,Cash on Delivery,Paid,4998.00
+1863,1863,Wallet,Refunded,199.00
+1864,1864,Wallet,Paid,1199.00
+1865,1865,Wallet,Paid,399.00
+1866,1866,Wallet,Paid,3597.00
+1867,1867,Net Banking,Refunded,854.05
+1868,1868,Cash on Delivery,Paid,4842.45
+1869,1869,UPI,Refunded,4811.70
+1870,1870,Net Banking,Paid,4887.30
+1871,1871,UPI,Paid,6546.30
+1872,1872,Wallet,Paid,2398.00
+1873,1873,Wallet,Refunded,4998.00
+1874,1874,UPI,Paid,2499.00
+1875,1875,Wallet,Paid,474.05
+1876,1876,Card,Paid,254.15
+1877,1877,Wallet,Paid,2873.35
+1878,1878,UPI,Paid,8630.80
+1879,1879,UPI,Paid,1424.05
+1880,1880,Cash on Delivery,Refunded,3437.60
+1881,1881,Wallet,Refunded,6790.65
+1882,1882,UPI,Paid,9071.35
+1883,1883,UPI,Paid,7226.20
+1884,1884,Net Banking,Paid,7351.55
+1885,1885,UPI,Refunded,1098.00
+1886,1886,Card,Paid,2398.00
+1887,1887,Card,Refunded,1599.20
+1888,1888,Cash on Delivery,Refunded,1139.05
+1889,1889,UPI,Paid,7197.20
+1890,1890,Card,Paid,6296.60
+1891,1891,Cash on Delivery,Paid,1499.00
+1892,1892,UPI,Paid,3962.15
+1893,1893,Card,Refunded,699.00
+1894,1894,Wallet,Paid,2097.00
+1895,1895,Wallet,Paid,6136.15
+1896,1896,Wallet,Paid,3329.25
+1897,1897,Net Banking,Paid,12395.30
+1898,1898,Net Banking,Paid,1777.20
+1899,1899,Net Banking,Paid,1063.15
+1900,1900,Wallet,Paid,8747.30
+1901,1901,Cash on Delivery,Paid,1057.20
+1902,1902,Card,Paid,813.35
+1903,1903,Wallet,Paid,11971.70
+1904,1904,Net Banking,Paid,4498.00
+1905,1905,Net Banking,Paid,4632.45
+1906,1906,Card,Paid,299.00
+1907,1907,Cash on Delivery,Paid,3263.15
+1908,1908,Net Banking,Paid,8646.40
+1909,1909,Card,Paid,1799.10
+1910,1910,Net Banking,Refunded,9497.00
+1911,1911,UPI,Refunded,299.00
+1912,1912,UPI,Paid,2658.20
+1913,1913,Card,Paid,3697.00
+1914,1914,Cash on Delivery,Paid,2898.20
+1915,1915,UPI,Refunded,1398.00
+1916,1916,Cash on Delivery,Paid,4581.25
+1917,1917,Wallet,Paid,5681.05
+1918,1918,Cash on Delivery,Paid,13021.35
+1919,1919,Net Banking,Paid,2374.05
+1920,1920,Card,Paid,4547.30
+1921,1921,Net Banking,Paid,3316.40
+1922,1922,Wallet,Paid,19995.00
+1923,1923,Net Banking,Refunded,179.10
+1924,1924,Cash on Delivery,Paid,6171.45
+1925,1925,Wallet,Refunded,5597.20
+1926,1926,Wallet,Paid,6461.55
+1927,1927,Net Banking,Paid,668.15
+1928,1928,UPI,Paid,8497.50
+1929,1929,UPI,Paid,3897.00
+1930,1930,Wallet,Paid,1199.20
+1931,1931,Cash on Delivery,Paid,4997.00
+1932,1932,Cash on Delivery,Paid,2499.00
+1933,1933,UPI,Paid,1599.20
+1934,1934,UPI,Paid,4097.20
+1935,1935,Net Banking,Paid,2616.50
+1936,1936,Card,Paid,2998.00
+1937,1937,Net Banking,Paid,7647.05
+1938,1938,Cash on Delivery,Paid,1199.00
+1939,1939,Cash on Delivery,Paid,5146.10
+1940,1940,Cash on Delivery,Paid,9996.00
+1941,1941,Net Banking,Refunded,2499.00
+1942,1942,UPI,Paid,2245.65
+1943,1943,Card,Paid,14997.00
+1944,1944,Net Banking,Paid,3627.10
+1945,1945,Card,Paid,3797.00
+1946,1946,Net Banking,Paid,12747.45
+1947,1947,Net Banking,Refunded,5316.55
+1948,1948,Cash on Delivery,Paid,1998.00
+1949,1949,Card,Paid,12996.00
+1950,1950,UPI,Paid,3533.35
+1951,1951,UPI,Paid,4498.20
+1952,1952,Wallet,Paid,2948.10
+1953,1953,Net Banking,Refunded,899.00
+1954,1954,Card,Paid,7776.05
+1955,1955,Cash on Delivery,Paid,11371.25
+1956,1956,Net Banking,Paid,8697.30
+1957,1957,Card,Refunded,2392.15
+1958,1958,Card,Paid,6897.05
+1959,1959,Cash on Delivery,Paid,4999.00
+1960,1960,Card,Paid,11250.25
+1961,1961,Net Banking,Paid,4749.05
+1962,1962,UPI,Paid,12868.65
+1963,1963,Wallet,Paid,3752.05
+1964,1964,Net Banking,Paid,1682.05
+1965,1965,Net Banking,Paid,5603.10
+1966,1966,Wallet,Refunded,1999.00
+1967,1967,Wallet,Paid,1328.10
+1968,1968,Cash on Delivery,Paid,2067.10
+1969,1969,UPI,Paid,3785.05
+1970,1970,Cash on Delivery,Paid,3866.70
+1971,1971,Net Banking,Paid,4172.05
+1972,1972,UPI,Paid,1199.20
+1973,1973,Wallet,Paid,4749.05
+1974,1974,Wallet,Paid,2499.00
+1975,1975,Cash on Delivery,Refunded,5597.20
+1976,1976,Cash on Delivery,Paid,16445.70
+1977,1977,Cash on Delivery,Paid,4047.30
+1978,1978,UPI,Paid,1973.15
+1979,1979,Wallet,Paid,6348.25
+1980,1980,UPI,Paid,10646.45
+1981,1981,UPI,Paid,2203.15
+1982,1982,Cash on Delivery,Paid,1003.25
+1983,1983,UPI,Paid,6998.10
+1984,1984,Net Banking,Paid,16496.10
+1985,1985,Card,Paid,2322.25
+1986,1986,Cash on Delivery,Paid,12495.00
+1987,1987,Wallet,Paid,4698.25
+1988,1988,UPI,Refunded,538.20
+1989,1989,Wallet,Paid,2597.00
+1990,1990,UPI,Refunded,1465.15
+1991,1991,Card,Paid,1163.05
+1992,1992,Card,Paid,3198.20
+1993,1993,Card,Paid,7697.10
+1994,1994,Wallet,Paid,2398.00
+1995,1995,Wallet,Paid,4446.60
+1996,1996,Net Banking,Paid,4846.70
+1997,1997,Card,Paid,981.50
+1998,1998,UPI,Refunded,8121.45
+1999,1999,Card,Paid,3171.05
+2000,2000,Card,Paid,2673.05
